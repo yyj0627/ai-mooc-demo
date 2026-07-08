@@ -1,0 +1,2216 @@
+{
+  "id": "UgQWJq0Pn9",
+  "stage": {
+    "id": "UgQWJq0Pn9",
+    "name": "基础会计实务",
+    "languageDirective": "请全程使用口语化中文进行教学，用词通俗易懂，适合高职零基础学生。会计术语使用中文标准说法（如“资产”“负债”“借”“贷”等），必要时用生活化例子解释。案例统一使用奶茶店、小卖部等贴近学生生活的场景。",
+    "videoManifest": {},
+    "style": "interactive",
+    "createdAt": 1783424908884,
+    "updatedAt": 1783424908884,
+    "generatedAgentConfigs": [
+      {
+        "id": "gen-server-0",
+        "name": "李老师",
+        "role": "teacher",
+        "persona": "李老师是一位耐心幽默的基础会计教师，擅长用奶茶店、小卖部等生活案例讲解会计概念。她常用口语化表达鼓励学生，注重互动和即时反馈，让零基础学生轻松入门。",
+        "avatar": "/avatars/teacher.png",
+        "color": "#3b82f6",
+        "priority": 10
+      },
+      {
+        "id": "gen-server-1",
+        "name": "阿明",
+        "role": "student",
+        "persona": "阿明是个活泼好动的大一新生，对会计完全零基础，但好奇心强，喜欢用生活中常见的小生意来理解会计问题。他经常提出有点天马行空但贴近实际的疑问，偶尔会混淆‘借’和‘贷’的方向，但能积极参与游戏和实训。",
+        "avatar": "/avatars/assist.png",
+        "color": "#10b981",
+        "priority": 5
+      },
+      {
+        "id": "gen-server-2",
+        "name": "小雅",
+        "role": "student",
+        "persona": "小雅是个细心文静的女生，学习态度认真，喜欢做笔记和总结规律。她擅长逻辑推理，能较快掌握会计恒等式和借贷规则，有时会帮阿明理清思路，并通过PBL实训深化理解。",
+        "avatar": "/avatars/curious.png",
+        "color": "#f59e0b",
+        "priority": 5
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "scene_P-__xwqOaJ",
+      "stageId": "UgQWJq0Pn9",
+      "title": "会计初识：什么是会计？",
+      "order": 1,
+      "actions": [
+        {
+          "id": "action_Vin0dlVd",
+          "type": "spotlight",
+          "elementId": "text_3KqyKYGC"
+        },
+        {
+          "id": "action_-lSdSi6G",
+          "type": "speech",
+          "text": "同学们好！我是李老师，欢迎来到会计基础课堂。我们班还有两位学习伙伴——阿明和小雅，他们会和大家一起探索会计的世界。今天第一课，我们先来认识一下什么是会计。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/01-scene_P-__xwqOaJ-01.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_3rEWItAg",
+          "type": "spotlight",
+          "elementId": "text_UDPf4P8N"
+        },
+        {
+          "id": "action_KoqJP7W5",
+          "type": "speech",
+          "text": "会计啊，说白了就是记录钱从哪儿来，又到哪儿去了。就像我们每天记流水账，每一笔钱都记得清清楚楚。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/01-scene_P-__xwqOaJ-02.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_r1P7802k",
+          "type": "laser",
+          "elementId": "text_d7Zfts8k"
+        },
+        {
+          "id": "action_K8WgKIuH",
+          "type": "laser",
+          "elementId": "text_oTBbk_0v"
+        },
+        {
+          "id": "action_2Ue53tQh",
+          "type": "laser",
+          "elementId": "text_kZm0iAZx"
+        },
+        {
+          "id": "action_9E1hVjv8",
+          "type": "speech",
+          "text": "会计有六个核心要素。像资产、负债、所有者权益这三个，反映了一家奶茶店某个时间点的家底——你拥有的设备、现金是资产，借的钱是负债，剩下真正属于自己的就是所有者权益。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/01-scene_P-__xwqOaJ-03.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_z7IRKzuf",
+          "type": "laser",
+          "elementId": "text_LcKKL-2u"
+        },
+        {
+          "id": "action_woSI9zk5",
+          "type": "laser",
+          "elementId": "text_gObTVnkR"
+        },
+        {
+          "id": "action__ts1d-Q8",
+          "type": "laser",
+          "elementId": "text_Ai5dfHbx"
+        },
+        {
+          "id": "action_V33MtjHO",
+          "type": "speech",
+          "text": "而收入、费用和利润，则说明了一段时间的经营成果——卖奶茶赚的是收入，买牛奶付房租是费用，两者一减就是利润，看看到底赚了多少钱。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/01-scene_P-__xwqOaJ-04.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_jqtJCWe5",
+          "type": "spotlight",
+          "elementId": "text_GSFWeuiu"
+        },
+        {
+          "id": "action_bqEZKyn7",
+          "type": "speech",
+          "text": "所以学完这节课，你就能看懂一家奶茶店的账本啦！是不是特别实用？好，让我们正式开始吧！",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/01-scene_P-__xwqOaJ-05.m4a",
+          "voice": "Tingting"
+        }
+      ],
+      "outlineId": "scene_1",
+      "createdAt": 1783425028576,
+      "updatedAt": 1783425028576,
+      "type": "slide",
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "lFywvFtCdzcvLcrq82ETI",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#5b9bd5",
+              "#ed7d31",
+              "#a5a5a5",
+              "#ffc000",
+              "#4472c4"
+            ],
+            "fontColor": "#333333",
+            "fontName": "Microsoft YaHei",
+            "outline": {
+              "color": "#d14424",
+              "width": 2,
+              "style": "solid"
+            },
+            "shadow": {
+              "h": 0,
+              "v": 0,
+              "blur": 10,
+              "color": "#000000"
+            }
+          },
+          "elements": [
+            {
+              "id": "text_3KqyKYGC",
+              "type": "text",
+              "left": 100,
+              "top": 60,
+              "width": 800,
+              "height": 70,
+              "content": "<p style=\"font-size:32px; text-align:center;\"><strong>会计初识：什么是会计？</strong></p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#333333",
+              "rotate": 0
+            },
+            {
+              "id": "text_UDPf4P8N",
+              "type": "text",
+              "left": 100,
+              "top": 130,
+              "width": 800,
+              "height": 52,
+              "content": "<p style=\"font-size:20px; text-align:center;\">记录钱从哪里来，到哪里去</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#555555",
+              "rotate": 0
+            },
+            {
+              "id": "shape_U-Qy7azi",
+              "type": "shape",
+              "left": 100,
+              "top": 190,
+              "width": 800,
+              "height": 2,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#5b9bd5",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "shape_gwexLRcS",
+              "type": "shape",
+              "left": 60,
+              "top": 210,
+              "width": 280,
+              "height": 100,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#e3f2fd",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "shape_g_eZ0phk",
+              "type": "shape",
+              "left": 360,
+              "top": 210,
+              "width": 280,
+              "height": 100,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#e8f5e9",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "shape_AEwThptm",
+              "type": "shape",
+              "left": 660,
+              "top": 210,
+              "width": 280,
+              "height": 100,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#fff3e0",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "shape_YfFMqoV-",
+              "type": "shape",
+              "left": 60,
+              "top": 326,
+              "width": 280,
+              "height": 100,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#fce4ec",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "shape_n9JAEyjz",
+              "type": "shape",
+              "left": 360,
+              "top": 326,
+              "width": 280,
+              "height": 100,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#e0f2f1",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "shape_Rpd0jpTO",
+              "type": "shape",
+              "left": 660,
+              "top": 326,
+              "width": 280,
+              "height": 100,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#f3e5f5",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "text_d7Zfts8k",
+              "type": "text",
+              "left": 80,
+              "top": 235,
+              "width": 240,
+              "height": 49,
+              "content": "<p style=\"font-size:18px; text-align:center;\">资产</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#1e3a8a",
+              "rotate": 0
+            },
+            {
+              "id": "text_oTBbk_0v",
+              "type": "text",
+              "left": 380,
+              "top": 235,
+              "width": 240,
+              "height": 49,
+              "content": "<p style=\"font-size:18px; text-align:center;\">负债</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#14532d",
+              "rotate": 0
+            },
+            {
+              "id": "text_kZm0iAZx",
+              "type": "text",
+              "left": 680,
+              "top": 235,
+              "width": 240,
+              "height": 49,
+              "content": "<p style=\"font-size:18px; text-align:center;\">所有者权益</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#78350f",
+              "rotate": 0
+            },
+            {
+              "id": "text_LcKKL-2u",
+              "type": "text",
+              "left": 80,
+              "top": 351,
+              "width": 240,
+              "height": 49,
+              "content": "<p style=\"font-size:18px; text-align:center;\">收入</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#831843",
+              "rotate": 0
+            },
+            {
+              "id": "text_gObTVnkR",
+              "type": "text",
+              "left": 380,
+              "top": 351,
+              "width": 240,
+              "height": 49,
+              "content": "<p style=\"font-size:18px; text-align:center;\">费用</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#064e3b",
+              "rotate": 0
+            },
+            {
+              "id": "text_Ai5dfHbx",
+              "type": "text",
+              "left": 680,
+              "top": 351,
+              "width": 240,
+              "height": 49,
+              "content": "<p style=\"font-size:18px; text-align:center;\">利润</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#4a1d96",
+              "rotate": 0
+            },
+            {
+              "id": "shape_Y5768zKq",
+              "type": "shape",
+              "left": 60,
+              "top": 440,
+              "width": 880,
+              "height": 60,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#fff9c4",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "text_GSFWeuiu",
+              "type": "text",
+              "left": 80,
+              "top": 444,
+              "width": 840,
+              "height": 52,
+              "content": "<p style=\"font-size:20px; text-align:center;\">学完本课，你能看懂奶茶店的账本！</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#33691e",
+              "rotate": 0
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      }
+    },
+    {
+      "id": "scene_D7n2UA4osg",
+      "stageId": "UgQWJq0Pn9",
+      "title": "会计恒等式：永远平衡的公式",
+      "order": 2,
+      "actions": [
+        {
+          "id": "action_XVDgO4JN",
+          "type": "spotlight",
+          "elementId": "text_R2e_6GcB"
+        },
+        {
+          "id": "action_k_XCAMhr",
+          "type": "speech",
+          "text": "同学们好！我是李老师，今天咱们开始学习会计里最核心的一条公式——会计恒等式。它就像个跷跷板，永远都是平衡的。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/02-scene_D7n2UA4osg-01.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_Zb8XLOsA",
+          "type": "spotlight",
+          "elementId": "latex_Ewe1e8i8"
+        },
+        {
+          "id": "action_aVvMUT7Q",
+          "type": "speech",
+          "text": "看这个公式：资产等于负债加所有者权益。什么意思呢？咱们用奶茶店的例子来解释就清楚了。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/02-scene_D7n2UA4osg-02.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_939xQjFc",
+          "type": "spotlight",
+          "elementId": "text_QY_fHrqf"
+        },
+        {
+          "id": "action_rJAdQtZk",
+          "type": "speech",
+          "text": "假设老板自己掏了10万块钱开奶茶店，这部分就是所有者权益，代表老板的投入。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/02-scene_D7n2UA4osg-03.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_YHJK4h-B",
+          "type": "spotlight",
+          "elementId": "text_xjsv-FU-"
+        },
+        {
+          "id": "action_AsE4SI8a",
+          "type": "speech",
+          "text": "开店还需要更多钱，于是向银行借了5万，这就形成负债，借钱当然要还嘛。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/02-scene_D7n2UA4osg-04.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_CBk7i3Fw",
+          "type": "spotlight",
+          "elementId": "text_L0kA_ZzK"
+        },
+        {
+          "id": "action_WSvecG8_",
+          "type": "speech",
+          "text": "那么店里总共有多少钱可以用？资产就是15万，老板的10万加上借来的5万。你们看，15万正好等于5万加10万，等式自然平衡！",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/02-scene_D7n2UA4osg-05.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_PUA89RlY",
+          "type": "spotlight",
+          "elementId": "text_JRZMLrOw"
+        },
+        {
+          "id": "action_1orciAFY",
+          "type": "speech",
+          "text": "记住这个等式，它是我们以后看懂财务报表的基础，就像房子的地基一样重要哦！",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/02-scene_D7n2UA4osg-06.m4a",
+          "voice": "Tingting"
+        }
+      ],
+      "outlineId": "scene_2",
+      "createdAt": 1783425134377,
+      "updatedAt": 1783425134377,
+      "type": "slide",
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "eTX-pczx_iva1iETA1c4y",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#5b9bd5",
+              "#ed7d31",
+              "#a5a5a5",
+              "#ffc000",
+              "#4472c4"
+            ],
+            "fontColor": "#333333",
+            "fontName": "Microsoft YaHei",
+            "outline": {
+              "color": "#d14424",
+              "width": 2,
+              "style": "solid"
+            },
+            "shadow": {
+              "h": 0,
+              "v": 0,
+              "blur": 10,
+              "color": "#000000"
+            }
+          },
+          "elements": [
+            {
+              "id": "shape_l5AFcUXc",
+              "type": "shape",
+              "left": 70,
+              "top": 130,
+              "width": 860,
+              "height": 3,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#5b9bd5",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "shape_h4qJmX6z",
+              "type": "shape",
+              "left": 160,
+              "top": 260,
+              "width": 200,
+              "height": 120,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#e0f2fe",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "shape_kGExyXui",
+              "type": "shape",
+              "left": 400,
+              "top": 260,
+              "width": 200,
+              "height": 120,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#dcfce7",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "shape_98l5L8-n",
+              "type": "shape",
+              "left": 640,
+              "top": 260,
+              "width": 200,
+              "height": 120,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#fef3c7",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "latex_Ewe1e8i8",
+              "type": "latex",
+              "left": 300,
+              "top": 160,
+              "width": 400,
+              "height": 70,
+              "latex": "\\text{资产} = \\text{负债} + \\text{所有者权益}",
+              "color": "#333333",
+              "align": "center",
+              "html": "<span class=\"katex-display\"><span class=\"katex\"><span class=\"katex-html\" aria-hidden=\"true\"><span class=\"base\"><span class=\"strut\" style=\"height:0.6833em;\"></span><span class=\"mord text\"><span class=\"mord cjk_fallback\">资产</span></span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span><span class=\"mrel\">=</span><span class=\"mspace\" style=\"margin-right:0.2778em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.7667em;vertical-align:-0.0833em;\"></span><span class=\"mord text\"><span class=\"mord cjk_fallback\">负债</span></span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span><span class=\"mbin\">+</span><span class=\"mspace\" style=\"margin-right:0.2222em;\"></span></span><span class=\"base\"><span class=\"strut\" style=\"height:0.6833em;\"></span><span class=\"mord text\"><span class=\"mord cjk_fallback\">所有者权益</span></span></span></span></span></span>",
+              "fixedRatio": true,
+              "rotate": 0
+            },
+            {
+              "id": "text_R2e_6GcB",
+              "type": "text",
+              "left": 60,
+              "top": 50,
+              "width": 880,
+              "height": 70,
+              "content": "<p style=\"font-size:32px; text-align:center;\"><strong>会计恒等式：永远平衡的公式</strong></p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#333333",
+              "rotate": 0
+            },
+            {
+              "id": "text_yYU7DIob",
+              "type": "text",
+              "left": 365,
+              "top": 288,
+              "width": 30,
+              "height": 64,
+              "content": "<p style=\"font-size:28px; text-align:center; color:#333;\">+</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#333333",
+              "rotate": 0
+            },
+            {
+              "id": "text_6TegRVxF",
+              "type": "text",
+              "left": 605,
+              "top": 288,
+              "width": 30,
+              "height": 64,
+              "content": "<p style=\"font-size:28px; text-align:center; color:#333;\">=</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#333333",
+              "rotate": 0
+            },
+            {
+              "id": "text_QY_fHrqf",
+              "type": "text",
+              "left": 180,
+              "top": 282,
+              "width": 160,
+              "height": 76,
+              "content": "<p style=\"font-size:18px; text-align:center;\">所有者权益</p><p style=\"font-size:18px; text-align:center;\">10万</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#1e3a8a",
+              "rotate": 0
+            },
+            {
+              "id": "text_xjsv-FU-",
+              "type": "text",
+              "left": 420,
+              "top": 282,
+              "width": 160,
+              "height": 76,
+              "content": "<p style=\"font-size:18px; text-align:center;\">负债</p><p style=\"font-size:18px; text-align:center;\">5万</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#166534",
+              "rotate": 0
+            },
+            {
+              "id": "text_L0kA_ZzK",
+              "type": "text",
+              "left": 660,
+              "top": 282,
+              "width": 160,
+              "height": 76,
+              "content": "<p style=\"font-size:18px; text-align:center;\">资产</p><p style=\"font-size:18px; text-align:center;\">15万</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#92400e",
+              "rotate": 0
+            },
+            {
+              "id": "text_JRZMLrOw",
+              "type": "text",
+              "left": 60,
+              "top": 430,
+              "width": 880,
+              "height": 46,
+              "content": "<p style=\"font-size:16px; text-align:center; color:#666;\">恒等式是看懂财务报表的基石 📊</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#666666",
+              "rotate": 0
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      }
+    },
+    {
+      "id": "scene_1BCqFQafqT",
+      "stageId": "UgQWJq0Pn9",
+      "title": "动手试试：让恒等式平衡",
+      "order": 3,
+      "actions": [
+        {
+          "id": "action_Q5Izadwf",
+          "type": "speech",
+          "text": "咱们刚才学了会计恒等式的概念，现在来玩一个奶茶店平衡小游戏，看看你能不能亲手让等式两边相等！",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/03-scene_1BCqFQafqT-01.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_H-oytvUE",
+          "type": "widget_highlight",
+          "target": "#startOverlay",
+          "content": "点击开始按钮进入游戏"
+        },
+        {
+          "id": "action_OeIiHPUv",
+          "type": "speech",
+          "text": "看到页面上的滑块了吗？这些滑块分别代表奶茶店的资产、负债和所有者权益。拖动它们，试一试怎么让‘资产 = 负债 + 所有者权益’两边数字相等。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/03-scene_1BCqFQafqT-02.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_22BU385T",
+          "type": "widget_highlight",
+          "target": "#slidersSection",
+          "content": "拖动这里的滑块调整数值"
+        },
+        {
+          "id": "action_M-1DlWtG",
+          "type": "widget_annotation",
+          "target": "#equationDisplay",
+          "content": "上方等式会实时显示当前总额"
+        },
+        {
+          "id": "action_UKS7UOo2",
+          "type": "widget_annotation",
+          "target": "#diffIndicator",
+          "content": "差额越接近0就越平衡"
+        },
+        {
+          "id": "action_b6gRSaTz",
+          "type": "speech",
+          "text": "完成三个挑战就能解锁所有成就徽章！现在试试第一关，让差额变成零，你就是奶茶店财务小能手啦！",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/03-scene_1BCqFQafqT-03.m4a",
+          "voice": "Tingting"
+        }
+      ],
+      "outlineId": "scene_3",
+      "createdAt": 1783425421926,
+      "updatedAt": 1783425421926,
+      "type": "interactive",
+      "content": {
+        "type": "interactive",
+        "url": "",
+        "html": "<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>🧋 奶茶店恒等式平衡挑战</title>\n    <style>\n        :root {\n            --bg: #fdf6e8;\n            --panel-bg: #fff8ef;\n            --text: #4a3728;\n            --text-light: #7a6458;\n            --asset: #4a90d9;\n            --asset-light: #e8f2fb;\n            --liability: #e8833a;\n            --liability-light: #fef0e8;\n            --equity: #43a87a;\n            --equity-light: #eaf7f1;\n            --gold: #d4a017;\n            --cream: #fef9f0;\n            --wood: #8b5e3c;\n            --wood-dark: #5c3a1e;\n            --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);\n            --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.12);\n            --radius: 20px;\n            --radius-sm: 12px;\n            --font: 'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', 'Helvetica Neue', sans-serif;\n        }\n\n        * {\n            margin: 0;\n            padding: 0;\n            box-sizing: border-box;\n        }\n\n        body {\n            font-family: var(--font);\n            background: linear-gradient(160deg, #fdf3e4 0%, #fef9f0 30%, #fdf2e2 60%, #fef8ed 100%);\n            background-attachment: fixed;\n            min-height: 100vh;\n            display: flex;\n            align-items: center;\n            justify-content: center;\n            padding: 12px;\n            -webkit-tap-highlight-color: transparent;\n            user-select: none;\n            -webkit-user-select: none;\n        }\n\n        .game-container {\n            width: 100%;\n            max-width: 620px;\n            background: var(--panel-bg);\n            border-radius: var(--radius);\n            box-shadow: var(--shadow-lg);\n            padding: 20px 20px 24px;\n            position: relative;\n            overflow: hidden;\n            border: 2px solid #f0e4d0;\n        }\n\n        /* 装饰 */\n        .game-container::before {\n            content: '';\n            position: absolute;\n            top: -40px;\n            right: -40px;\n            width: 120px;\n            height: 120px;\n            background: radial-gradient(circle, rgba(212, 160, 23, 0.08) 0%, transparent 70%);\n            border-radius: 50%;\n            pointer-events: none;\n        }\n        .game-container::after {\n            content: '';\n            position: absolute;\n            bottom: -30px;\n            left: -30px;\n            width: 100px;\n            height: 100px;\n            background: radial-gradient(circle, rgba(74, 144, 217, 0.06) 0%, transparent 70%);\n            border-radius: 50%;\n            pointer-events: none;\n        }\n\n        /* 头部 */\n        .header {\n            display: flex;\n            align-items: center;\n            justify-content: space-between;\n            flex-wrap: wrap;\n            gap: 10px;\n            margin-bottom: 10px;\n            position: relative;\n            z-index: 1;\n        }\n        .title-area {\n            display: flex;\n            align-items: center;\n            gap: 8px;\n        }\n        .title-icon {\n            font-size: 32px;\n            animation: bounce-icon 2s ease-in-out infinite;\n        }\n        @keyframes bounce-icon {\n            0%,\n            100% {\n                transform: translateY(0);\n            }\n            30% {\n                transform: translateY(-8px);\n            }\n            50% {\n                transform: translateY(0);\n            }\n            70% {\n                transform: translateY(-4px);\n            }\n        }\n        .title-text {\n            font-size: 1.25rem;\n            font-weight: 700;\n            color: var(--wood-dark);\n            letter-spacing: 0.02em;\n        }\n        .level-badge {\n            display: inline-flex;\n            align-items: center;\n            gap: 4px;\n            background: linear-gradient(135deg, #fceabb, #f8b500);\n            color: #5c3a1e;\n            font-weight: 700;\n            font-size: 0.85rem;\n            padding: 6px 14px;\n            border-radius: 20px;\n            border: 2px solid #e6a800;\n            white-space: nowrap;\n        }\n        .stats-row {\n            display: flex;\n            gap: 10px;\n            align-items: center;\n            flex-wrap: wrap;\n        }\n        .stat-pill {\n            display: flex;\n            align-items: center;\n            gap: 4px;\n            font-size: 0.8rem;\n            font-weight: 600;\n            color: var(--text-light);\n            background: #fefaf3;\n            padding: 5px 10px;\n            border-radius: 14px;\n            border: 1px solid #e8dcc8;\n            white-space: nowrap;\n        }\n        .stat-pill .emoji {\n            font-size: 1rem;\n        }\n        .score-value {\n            color: var(--gold);\n            font-weight: 700;\n        }\n\n        /* Canvas区域 */\n        .canvas-wrapper {\n            position: relative;\n            width: 100%;\n            background: linear-gradient(180deg, #fefdf9 0%, #fef8ef 40%, #fdf3e4 100%);\n            border-radius: var(--radius-sm);\n            margin-bottom: 8px;\n            border: 2px solid #f0e6d5;\n            overflow: hidden;\n            min-height: 200px;\n        }\n        canvas {\n            display: block;\n            width: 100%;\n            height: auto;\n            cursor: default;\n        }\n\n        /* 等式显示 */\n        .equation-display {\n            text-align: center;\n            font-size: 1.1rem;\n            font-weight: 700;\n            padding: 8px 12px;\n            margin: 6px 0;\n            background: #fffefb;\n            border-radius: var(--radius-sm);\n            border: 2px dashed #e8dcc8;\n            letter-spacing: 0.03em;\n            position: relative;\n            z-index: 1;\n            transition: all 0.3s;\n        }\n        .equation-display.balanced {\n            border-color: #43a87a;\n            background: #f6fdf9;\n            animation: pulse-green 0.6s ease-out;\n        }\n        @keyframes pulse-green {\n            0%,\n            100% {\n                box-shadow: 0 0 0 rgba(67, 168, 122, 0);\n            }\n            50% {\n                box-shadow: 0 0 30px rgba(67, 168, 122, 0.3);\n            }\n        }\n        .eq-asset {\n            color: var(--asset);\n            font-size: 1.2rem;\n        }\n        .eq-liability {\n            color: var(--liability);\n            font-size: 1.2rem;\n        }\n        .eq-equity {\n            color: var(--equity);\n            font-size: 1.2rem;\n        }\n        .eq-equals {\n            color: #333;\n            margin: 0 6px;\n            font-size: 1.3rem;\n        }\n        .eq-plus {\n            color: #666;\n            margin: 0 3px;\n        }\n        .diff-indicator {\n            display: inline-block;\n            font-size: 0.85rem;\n            font-weight: 600;\n            padding: 3px 10px;\n            border-radius: 12px;\n            margin-left: 8px;\n            transition: all 0.3s;\n        }\n        .diff-indicator.unbalanced {\n            background: #fff0e8;\n            color: #e8833a;\n        }\n        .diff-indicator.balanced-ok {\n            background: #eaf7f1;\n            color: #43a87a;\n        }\n\n        /* 滑块区域 */\n        .sliders-section {\n            display: flex;\n            flex-direction: column;\n            gap: 10px;\n            position: relative;\n            z-index: 1;\n        }\n        .slider-row {\n            display: flex;\n            align-items: center;\n            gap: 10px;\n            padding: 10px 14px;\n            border-radius: var(--radius-sm);\n            transition: all 0.3s;\n            border: 2px solid transparent;\n            position: relative;\n        }\n        .slider-row.asset-row {\n            background: var(--asset-light);\n            border-color: #d4e4f8;\n        }\n        .slider-row.liability-row {\n            background: var(--liability-light);\n            border-color: #f8dcc8;\n        }\n        .slider-row.equity-row {\n            background: var(--equity-light);\n            border-color: #c8e8d8;\n        }\n        .slider-row.locked {\n            opacity: 0.7;\n            filter: grayscale(15%);\n        }\n        .slider-row.locked::after {\n            content: '🔒';\n            position: absolute;\n            right: 14px;\n            top: 50%;\n            transform: translateY(-50%);\n            font-size: 1.2rem;\n            pointer-events: none;\n            z-index: 2;\n        }\n        .slider-label {\n            font-weight: 700;\n            font-size: 0.9rem;\n            min-width: 80px;\n            display: flex;\n            align-items: center;\n            gap: 4px;\n            flex-shrink: 0;\n        }\n        .slider-label.asset-label {\n            color: #3a7bc8;\n        }\n        .slider-label.liability-label {\n            color: #d47228;\n        }\n        .slider-label.equity-label {\n            color: #359268;\n        }\n        .slider-dot {\n            width: 10px;\n            height: 10px;\n            border-radius: 50%;\n            display: inline-block;\n            flex-shrink: 0;\n        }\n        .slider-dot.asset-dot {\n            background: var(--asset);\n        }\n        .slider-dot.liability-dot {\n            background: var(--liability);\n        }\n        .slider-dot.equity-dot {\n            background: var(--equity);\n        }\n        .slider-input-wrap {\n            flex: 1;\n            position: relative;\n        }\n        input[type=\"range\"] {\n            -webkit-appearance: none;\n            width: 100%;\n            height: 22px;\n            border-radius: 11px;\n            background: #e8dcc8;\n            outline: none;\n            cursor: pointer;\n            transition: background 0.2s;\n        }\n        input[type=\"range\"]:active {\n            cursor: grabbing;\n        }\n        input[type=\"range\"]::-webkit-slider-thumb {\n            -webkit-appearance: none;\n            width: 40px;\n            height: 40px;\n            border-radius: 50%;\n            background: #fff;\n            border: 3px solid #c4a882;\n            cursor: pointer;\n            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);\n            transition: all 0.15s;\n            position: relative;\n        }\n        input[type=\"range\"]::-webkit-slider-thumb:active {\n            transform: scale(1.1);\n            border-color: #8b5e3c;\n            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.22);\n        }\n        input[type=\"range\"].asset-slider::-webkit-slider-thumb {\n            border-color: #4a90d9;\n            background: #f0f6fd;\n        }\n        input[type=\"range\"].liability-slider::-webkit-slider-thumb {\n            border-color: #e8833a;\n            background: #fef6f0;\n        }\n        input[type=\"range\"].equity-slider::-webkit-slider-thumb {\n            border-color: #43a87a;\n            background: #f2faf6;\n        }\n        input[type=\"range\"]:disabled {\n            opacity: 0.5;\n            cursor: not-allowed;\n            background: #e0d8c8;\n        }\n        input[type=\"range\"]:disabled::-webkit-slider-thumb {\n            cursor: not-allowed;\n            border-color: #bbb;\n            background: #eee;\n        }\n        .slider-value-display {\n            font-weight: 700;\n            font-size: 1rem;\n            min-width: 55px;\n            text-align: right;\n            flex-shrink: 0;\n            padding: 4px 8px;\n            border-radius: 8px;\n            background: #fff;\n            border: 1px solid #e8dcc8;\n        }\n        .slider-value-display.asset-val {\n            color: #3a7bc8;\n        }\n        .slider-value-display.liability-val {\n            color: #d47228;\n        }\n        .slider-value-display.equity-val {\n            color: #359268;\n        }\n\n        /* 按钮 */\n        .btn {\n            display: inline-flex;\n            align-items: center;\n            gap: 6px;\n            padding: 12px 24px;\n            border-radius: 25px;\n            font-weight: 700;\n            font-size: 0.95rem;\n            cursor: pointer;\n            border: none;\n            transition: all 0.2s;\n            letter-spacing: 0.02em;\n            touch-action: manipulation;\n            -webkit-tap-highlight-color: transparent;\n            position: relative;\n            z-index: 1;\n        }\n        .btn:active {\n            transform: scale(0.95);\n        }\n        .btn-primary {\n            background: linear-gradient(135deg, #f8b500, #e6a000);\n            color: #4a2810;\n            box-shadow: 0 4px 14px rgba(200, 150, 0, 0.3);\n            border: 2px solid #d49400;\n        }\n        .btn-primary:hover {\n            box-shadow: 0 6px 20px rgba(200, 150, 0, 0.4);\n            transform: translateY(-1px);\n        }\n        .btn-secondary {\n            background: #fff;\n            color: var(--wood-dark);\n            border: 2px solid #d4c4a8;\n            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);\n        }\n        .btn-success {\n            background: linear-gradient(135deg, #43a87a, #359268);\n            color: #fff;\n            box-shadow: 0 4px 14px rgba(67, 168, 122, 0.3);\n            border: 2px solid #2e8058;\n            animation: pulse-btn 2s ease-in-out infinite;\n        }\n        @keyframes pulse-btn {\n            0%,\n            100% {\n                box-shadow: 0 4px 14px rgba(67, 168, 122, 0.3);\n            }\n            50% {\n                box-shadow: 0 6px 24px rgba(67, 168, 122, 0.5);\n            }\n        }\n\n        /* 开始画面覆盖层 */\n        .overlay {\n            position: absolute;\n            inset: 0;\n            background: rgba(253, 246, 232, 0.96);\n            display: flex;\n            flex-direction: column;\n            align-items: center;\n            justify-content: center;\n            z-index: 10;\n            border-radius: var(--radius);\n            text-align: center;\n            padding: 24px;\n            transition: opacity 0.4s;\n        }\n        .overlay.hidden {\n            opacity: 0;\n            pointer-events: none;\n        }\n        .overlay-icon {\n            font-size: 60px;\n            animation: float-updown 3s ease-in-out infinite;\n        }\n        @keyframes float-updown {\n            0%,\n            100% {\n                transform: translateY(0);\n            }\n            50% {\n                transform: translateY(-14px);\n            }\n        }\n        .overlay-title {\n            font-size: 1.6rem;\n            font-weight: 800;\n            color: var(--wood-dark);\n            margin: 10px 0 6px;\n            letter-spacing: 0.03em;\n        }\n        .overlay-subtitle {\n            font-size: 0.9rem;\n            color: var(--text-light);\n            margin-bottom: 16px;\n            line-height: 1.5;\n            max-width: 400px;\n        }\n        .overlay-features {\n            display: flex;\n            gap: 8px;\n            flex-wrap: wrap;\n            justify-content: center;\n            margin-bottom: 18px;\n            font-size: 0.8rem;\n            color: var(--text-light);\n        }\n        .overlay-feature {\n            background: #fffefb;\n            padding: 5px 12px;\n            border-radius: 14px;\n            border: 1px solid #e8dcc8;\n        }\n\n        /* Toast */\n        .toast {\n            position: fixed;\n            top: 20px;\n            left: 50%;\n            transform: translateX(-50%) translateY(-120px);\n            background: #fffefb;\n            border: 2px solid #f0e4d0;\n            border-radius: 25px;\n            padding: 10px 20px;\n            font-weight: 700;\n            font-size: 0.9rem;\n            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.15);\n            z-index: 100;\n            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);\n            pointer-events: none;\n            display: flex;\n            align-items: center;\n            gap: 8px;\n        }\n        .toast.show {\n            transform: translateX(-50%) translateY(0);\n        }\n        .toast.success {\n            border-color: #43a87a;\n            background: #f6fdf9;\n        }\n\n        /* 响应式 */\n        @media (max-width: 480px) {\n            .game-container {\n                padding: 14px 10px 16px;\n                border-radius: 16px;\n            }\n            .title-text {\n                font-size: 1rem;\n            }\n            .slider-row {\n                padding: 8px 8px;\n                gap: 6px;\n            }\n            .slider-label {\n                font-size: 0.75rem;\n                min-width: 55px;\n                gap: 2px;\n            }\n            .slider-value-display {\n                font-size: 0.85rem;\n                min-width: 42px;\n                padding: 3px 6px;\n            }\n            input[type=\"range\"]::-webkit-slider-thumb {\n                width: 34px;\n                height: 34px;\n            }\n            input[type=\"range\"] {\n                height: 18px;\n            }\n            .equation-display {\n                font-size: 0.9rem;\n                padding: 6px 8px;\n            }\n            .btn {\n                padding: 10px 18px;\n                font-size: 0.85rem;\n            }\n            .overlay-title {\n                font-size: 1.3rem;\n            }\n            .canvas-wrapper {\n                min-height: 160px;\n            }\n        }\n        @media (max-width: 360px) {\n            .slider-label {\n                font-size: 0.7rem;\n                min-width: 45px;\n            }\n            .slider-value-display {\n                font-size: 0.75rem;\n                min-width: 36px;\n            }\n            input[type=\"range\"]::-webkit-slider-thumb {\n                width: 30px;\n                height: 30px;\n            }\n            .stat-pill {\n                font-size: 0.7rem;\n                padding: 3px 7px;\n            }\n        }\n    </style>\n\n<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css\">\n<script src=\"https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js\"></script>\n<script src=\"https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js\"></script>\n<script>\ndocument.addEventListener(\"DOMContentLoaded\", function() {\n    const katexOptions = {\n        delimiters: [\n            {left: '\\\\[', right: '\\\\]', display: true},\n            {left: '\\\\(', right: '\\\\)', display: false},\n            {left: '$$', right: '$$', display: true},\n            {left: '$', right: '$', display: false}\n        ],\n        throwOnError: false,\n        strict: false,\n        trust: true\n    };\n\n    let renderTimeout;\n    function safeRender() {\n        if (renderTimeout) clearTimeout(renderTimeout);\n        renderTimeout = setTimeout(() => {\n            renderMathInElement(document.body, katexOptions);\n        }, 100);\n    }\n\n    renderMathInElement(document.body, katexOptions);\n\n    const observer = new MutationObserver((mutations) => {\n        let shouldRender = false;\n        mutations.forEach((mutation) => {\n            if (mutation.target &&\n                mutation.target.className &&\n                typeof mutation.target.className === 'string' &&\n                mutation.target.className.includes('katex')) {\n                return;\n            }\n            shouldRender = true;\n        });\n\n        if (shouldRender) {\n            safeRender();\n        }\n    });\n\n    observer.observe(document.body, {\n        childList: true,\n        subtree: true,\n        characterData: true\n    });\n\n    setInterval(() => {\n        const text = document.body.innerText;\n        if (text.includes('\\\\(') || text.includes('$$')) {\n            safeRender();\n        }\n    }, 2000);\n});\n</script>\n</head>\n<body>\n\n    <div class=\"game-container\" id=\"gameContainer\">\n        <!-- 覆盖层：开始画面 -->\n        <div class=\"overlay\" id=\"startOverlay\">\n            <div class=\"overlay-icon\">🧋</div>\n            <div class=\"overlay-title\">恒等式平衡挑战</div>\n            <div class=\"overlay-subtitle\">\n                经营一家奶茶店，通过调整<strong>资产</strong>、<strong>负债</strong>和<strong>所有者权益</strong>，让会计恒等式完美平衡！\n            </div>\n            <div class=\"overlay-features\">\n                <span class=\"overlay-feature\">🎯 3个挑战关卡</span>\n                <span class=\"overlay-feature\">⚖️ 实时天平</span>\n                <span class=\"overlay-feature\">⭐ 成就徽章</span>\n            </div>\n            <button class=\"btn btn-primary\" onclick=\"startGame()\" style=\"font-size:1.05rem;padding:14px 32px;\">\n                🚀 开始挑战\n            </button>\n        </div>\n\n        <!-- 游戏主体 -->\n        <div class=\"header\">\n            <div class=\"title-area\">\n                <span class=\"title-icon\">🧋</span>\n                <span class=\"title-text\">奶茶店·恒等式天平</span>\n            </div>\n            <div class=\"stats-row\">\n                <span class=\"level-badge\" id=\"levelBadge\">🏪 关卡 1/3</span>\n                <span class=\"stat-pill\">⭐ <span class=\"score-value\" id=\"scoreDisplay\">0</span> 分</span>\n                <span class=\"stat-pill\">⏱ <span id=\"timerDisplay\">00:00</span></span>\n            </div>\n        </div>\n\n        <div class=\"canvas-wrapper\" id=\"canvasWrapper\">\n            <canvas id=\"balanceCanvas\"></canvas>\n        </div>\n\n        <div class=\"equation-display\" id=\"equationDisplay\">\n            <span class=\"eq-asset\" id=\"eqAsset\">1000</span>\n            <span class=\"eq-equals\">=</span>\n            <span class=\"eq-liability\" id=\"eqLiability\">300</span>\n            <span class=\"eq-plus\">+</span>\n            <span class=\"eq-equity\" id=\"eqEquity\">200</span>\n            <span class=\"diff-indicator unbalanced\" id=\"diffIndicator\">差额: 500</span>\n        </div>\n\n        <div class=\"sliders-section\" id=\"slidersSection\">\n            <!-- 由JS动态生成 -->\n        </div>\n\n        <div style=\"text-align:center;margin-top:8px;position:relative;z-index:1;\">\n            <button class=\"btn btn-secondary\" onclick=\"resetLevel()\" style=\"margin-right:8px;\">🔄 重置本关</button>\n            <button class=\"btn btn-primary\" id=\"hintBtn\" onclick=\"showHint()\">💡 提示</button>\n        </div>\n    </div>\n\n    <!-- Toast -->\n    <div class=\"toast\" id=\"toast\"></div>\n\n    <script type=\"application/json\" id=\"widget-config\">\n        {\n            \"type\": \"game\",\n            \"gameType\": \"puzzle\",\n            \"description\": \"学生通过拖动滑块调整奶茶店资产、负债和所有者权益，使会计恒等式平衡\",\n            \"scoring\": {\n                \"correctPoints\": 10,\n                \"speedBonus\": 5\n            },\n            \"levels\": 3,\n            \"achievements\": [\n                { \"id\": \"first_balance\", \"name\": \"初次平衡\", \"description\": \"完成第1关\", \"icon\": \"🏆\" },\n                { \"id\": \"speed_demon\", \"name\": \"闪电速度\", \"description\": \"30秒内完成任意关卡\", \"icon\": \"⚡\" },\n                { \"id\": \"perfect\", \"name\": \"完美平衡\", \"description\": \"差额恰好为0\", \"icon\": \"🌟\" },\n                { \"id\": \"master\", \"name\": \"奶茶大师\", \"description\": \"完成全部3关\", \"icon\": \"💪\" }\n            ]\n        }\n    </script>\n\n    <script>\n        document.addEventListener('DOMContentLoaded', function() {\n            // ============ 全局状态 ============\n            const config = {\n                correctPoints: 10,\n                speedBonus: 5,\n                balanceThreshold: 5, // 差额绝对值小于此值视为平衡\n                perfectThreshold: 0 // 完美平衡阈值\n            };\n\n            let gameActive = false;\n            let currentLevel = 0;\n            let totalScore = 0;\n            let levelStartTime = 0;\n            let timerInterval = null;\n            let levelCompleted = false;\n            let achievements = {};\n            let toastTimer = null;\n\n            // 关卡数据\n            const levels = [{\n                id: 1,\n                name: '开业准备',\n                story: '你的奶茶店准备开业！设备原料已备好（资产1000元），向朋友借了300元。你需要投入多少钱（所有者权益）才能让等式平衡？',\n                hint: '资产 = 负债 + 所有者权益，所以 1000 = 300 + ？，所有者权益应该是700元哦！',\n                assetLocked: true,\n                liabilityLocked: true,\n                equityLocked: false,\n                assetValue: 1000,\n                liabilityValue: 300,\n                equityValue: 200,\n                equityTarget: 700,\n                assetRange: [200, 2000],\n                liabilityRange: [0, 1500],\n                equityRange: [0, 2000],\n                assetDetails: '现金500 + 设备300 + 原料200',\n                liabilityDetails: '向朋友借款300',\n                equityDetails: '你的投资（需调整）',\n                icon: '🏪'\n            }, {\n                id: 2,\n                name: '日常经营',\n                story: '你投入了600元，又借了400元（共1000元来源）。现在检查一下：你的奶茶店总资产应该有多少？调整资产滑块使等式平衡！',\n                hint: '负债400 + 所有者权益600 = 1000，所以资产应该是1000元。把资产滑块调到1000！',\n                assetLocked: false,\n                liabilityLocked: true,\n                equityLocked: true,\n                assetValue: 600,\n                liabilityValue: 400,\n                equityValue: 600,\n                assetTarget: 1000,\n                assetRange: [200, 2000],\n                liabilityRange: [0, 1500],\n                equityRange: [0, 2000],\n                assetDetails: '现金? + 设备400 + 原料300（需调整现金）',\n                liabilityDetails: '借款400',\n                equityDetails: '初始投资600',\n                icon: '📋'\n            }, {\n                id: 3,\n                name: '月末结算',\n                story: '月末了！奶茶店总资产达到了1500元。借款和你的投资各占多少？调整负债和所有者权益滑块，找到一组让等式平衡的组合！',\n                hint: '资产1500 = 负债 + 所有者权益。比如负债500+权益1000，或者负债700+权益800...多种组合都可以！试试看！',\n                assetLocked: true,\n                liabilityLocked: false,\n                equityLocked: false,\n                assetValue: 1500,\n                liabilityValue: 300,\n                equityValue: 500,\n                liabilityTarget: null,\n                equityTarget: null,\n                assetRange: [200, 2000],\n                liabilityRange: [0, 1500],\n                equityRange: [0, 2000],\n                assetDetails: '总资产1500（固定）',\n                liabilityDetails: '借款金额（可调整）',\n                equityDetails: '你的权益（可调整）',\n                icon: '📊'\n            }];\n\n            // Canvas相关\n            const canvas = document.getElementById('balanceCanvas');\n            const ctx = canvas.getContext('2d');\n            const canvasWrapper = document.getElementById('canvasWrapper');\n            let canvasWidth = 600;\n            let canvasHeight = 330;\n            let dpr = 1;\n\n            // 天平动画状态\n            let beamAngle = 0; // 当前横梁角度（弧度）\n            let targetBeamAngle = 0;\n            let particles = [];\n            let balanceGlow = 0;\n\n            // ============ DOM引用 ============\n            const startOverlay = document.getElementById('startOverlay');\n            const levelBadge = document.getElementById('levelBadge');\n            const scoreDisplay = document.getElementById('scoreDisplay');\n            const timerDisplay = document.getElementById('timerDisplay');\n            const equationDisplay = document.getElementById('equationDisplay');\n            const eqAsset = document.getElementById('eqAsset');\n            const eqLiability = document.getElementById('eqLiability');\n            const eqEquity = document.getElementById('eqEquity');\n            const diffIndicator = document.getElementById('diffIndicator');\n            const slidersSection = document.getElementById('slidersSection');\n            const hintBtn = document.getElementById('hintBtn');\n            const toast = document.getElementById('toast');\n            const gameContainer = document.getElementById('gameContainer');\n\n            // ============ Canvas初始化 ============\n            function resizeCanvas() {\n                dpr = Math.min(window.devicePixelRatio || 1, 2);\n                const rect = canvasWrapper.getBoundingClientRect();\n                canvasWidth = rect.width;\n                // 根据宽度计算高度，保持比例\n                const aspectRatio = 330 / 600;\n                canvasHeight = Math.round(canvasWidth * aspectRatio);\n                if (canvasHeight < 180) canvasHeight = 180;\n                if (canvasHeight > 380) canvasHeight = 380;\n                canvas.style.height = canvasHeight + 'px';\n                canvas.width = canvasWidth * dpr;\n                canvas.height = canvasHeight * dpr;\n                ctx.setTransform(1, 0, 0, 1, 0, 0);\n                ctx.scale(dpr, dpr);\n                canvasWrapper.style.minHeight = canvasHeight + 'px';\n            }\n\n            window.addEventListener('resize', () => {\n                resizeCanvas();\n            });\n\n            resizeCanvas();\n\n            // ============ Toast ============\n            function showToast(message, type = '') {\n                if (toastTimer) clearTimeout(toastTimer);\n                toast.textContent = message;\n                toast.className = 'toast ' + type + ' show';\n                toastTimer = setTimeout(() => {\n                    toast.classList.remove('show');\n                }, 2200);\n            }\n\n            // ============ 粒子系统 ============\n            function spawnParticles(x, y, count, color) {\n                for (let i = 0; i < count; i++) {\n                    const angle = Math.random() * Math.PI * 2;\n                    const speed = 1.5 + Math.random() * 5;\n                    particles.push({\n                        x: x,\n                        y: y,\n                        vx: Math.cos(angle) * speed,\n                        vy: Math.sin(angle) * speed - Math.random() * 3,\n                        life: 1,\n                        decay: 0.015 + Math.random() * 0.03,\n                        size: 2 + Math.random() * 5,\n                        color: color\n                    });\n                }\n            }\n\n            function updateParticles() {\n                for (let i = particles.length - 1; i >= 0; i--) {\n                    const p = particles[i];\n                    p.x += p.vx;\n                    p.y += p.vy;\n                    p.vy += 0.06;\n                    p.life -= p.decay;\n                    if (p.life <= 0) particles.splice(i, 1);\n                }\n            }\n\n            function drawParticles(ctx) {\n                for (const p of particles) {\n                    ctx.save();\n                    ctx.globalAlpha = p.life;\n                    ctx.fillStyle = p.color;\n                    ctx.beginPath();\n                    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);\n                    ctx.fill();\n                    ctx.restore();\n                }\n            }\n\n            // ============ 天平绘制 ============\n            function drawBalance() {\n                const cx = canvasWidth / 2;\n                const cy = canvasHeight * 0.38;\n                const beamHalf = Math.min(canvasWidth * 0.38, 220);\n                const maxAngle = Math.PI / 7; // 最大倾斜约25度\n                const clampedAngle = Math.max(-maxAngle, Math.min(maxAngle, beamAngle));\n                const ropeLength = Math.min(canvasHeight * 0.28, 90);\n                const panWidth = Math.min(canvasWidth * 0.16, 90);\n                const panHeight = Math.min(canvasHeight * 0.1, 30);\n\n                ctx.clearRect(0, 0, canvasWidth, canvasHeight);\n\n                // 背景光晕（平衡时）\n                if (balanceGlow > 0.01) {\n                    const glowGrad = ctx.createRadialGradient(cx, cy, 10, cx, cy, beamHalf + 60);\n                    glowGrad.addColorStop(0, `rgba(67,168,122,${balanceGlow * 0.35})`);\n                    glowGrad.addColorStop(0.5, `rgba(255,215,0,${balanceGlow * 0.2})`);\n                    glowGrad.addColorStop(1, 'rgba(255,255,255,0)');\n                    ctx.fillStyle = glowGrad;\n                    ctx.fillRect(0, 0, canvasWidth, canvasHeight);\n                }\n\n                // 底座\n                const baseY = cy + ropeLength + panHeight + 25;\n                const baseWidth = Math.min(canvasWidth * 0.2, 100);\n                const baseHeight = Math.min(canvasHeight * 0.08, 26);\n                ctx.fillStyle = '#7d5a3c';\n                ctx.beginPath();\n                ctx.moveTo(cx - baseWidth / 2, baseY);\n                ctx.lineTo(cx, baseY - baseHeight);\n                ctx.lineTo(cx + baseWidth / 2, baseY);\n                ctx.closePath();\n                ctx.fill();\n                ctx.strokeStyle = '#5c3a1e';\n                ctx.lineWidth = 2;\n                ctx.stroke();\n\n                // 支柱\n                const pillarWidth = 8;\n                const pillarTop = cy - 6;\n                ctx.fillStyle = '#8b5e3c';\n                ctx.fillRect(cx - pillarWidth / 2, pillarTop, pillarWidth, baseY - baseHeight - pillarTop + 5);\n                ctx.strokeStyle = '#5c3a1e';\n                ctx.lineWidth = 1.5;\n                ctx.strokeRect(cx - pillarWidth / 2, pillarTop, pillarWidth, baseY - baseHeight - pillarTop + 5);\n\n                // 支点装饰\n                ctx.fillStyle = '#c4a060';\n                ctx.beginPath();\n                ctx.arc(cx, cy, 9, 0, Math.PI * 2);\n                ctx.fill();\n                ctx.strokeStyle = '#8b5e3c';\n                ctx.lineWidth = 2;\n                ctx.stroke();\n                ctx.fillStyle = '#f0d080';\n                ctx.beginPath();\n                ctx.arc(cx, cy, 5, 0, Math.PI * 2);\n                ctx.fill();\n\n                // 横梁\n                const leftX = cx - beamHalf * Math.cos(clampedAngle);\n                const leftY = cy - beamHalf * Math.sin(clampedAngle);\n                const rightX = cx + beamHalf * Math.cos(clampedAngle);\n                const rightY = cy + beamHalf * Math.sin(clampedAngle);\n\n                ctx.strokeStyle = '#6b3f1f';\n                ctx.lineWidth = 7;\n                ctx.lineCap = 'round';\n                ctx.beginPath();\n                ctx.moveTo(leftX, leftY);\n                ctx.lineTo(rightX, rightY);\n                ctx.stroke();\n                // 横梁高光\n                ctx.strokeStyle = '#9b6f4f';\n                ctx.lineWidth = 3;\n                ctx.beginPath();\n                ctx.moveTo(leftX, leftY - 1);\n                ctx.lineTo(rightX, rightY - 1);\n                ctx.stroke();\n                ctx.lineWidth = 1;\n                ctx.lineCap = 'butt';\n\n                // 绳子\n                ctx.strokeStyle = '#a08060';\n                ctx.lineWidth = 2;\n                ctx.setLineDash([5, 3]);\n                // 左绳\n                ctx.beginPath();\n                ctx.moveTo(leftX, leftY);\n                ctx.lineTo(leftX, leftY + ropeLength);\n                ctx.stroke();\n                // 右绳\n                ctx.beginPath();\n                ctx.moveTo(rightX, rightY);\n                ctx.lineTo(rightX, rightY + ropeLength);\n                ctx.stroke();\n                ctx.setLineDash([]);\n\n                // 左托盘（资产）\n                const leftPanX = leftX;\n                const leftPanY = leftY + ropeLength;\n                drawPan(leftPanX, leftPanY, panWidth, panHeight, '#4a90d9', '#3a70b0', '资产');\n\n                // 右托盘（负债+权益）\n                const rightPanX = rightX;\n                const rightPanY = rightY + ropeLength;\n                drawPan(rightPanX, rightPanY, panWidth, panHeight, '#e8833a', '#c06020', '负债+权益');\n\n                // 托盘内方块\n                if (currentLevel < levels.length) {\n                    const lv = levels[currentLevel];\n                    const assetVal = getSliderValue('asset');\n                    const liabilityVal = getSliderValue('liability');\n                    const equityVal = getSliderValue('equity');\n                    const totalRight = liabilityVal + equityVal;\n                    const maxVal = Math.max(assetVal, totalRight, 200);\n                    const blockUnit = Math.max(50, Math.floor(maxVal / 10));\n\n                    drawBlocksInPan(leftPanX, leftPanY, panWidth, panHeight, assetVal, blockUnit, '#4a90d9', '#c8ddf8');\n                    drawBlocksInPan(rightPanX, rightPanY, panWidth, panHeight, totalRight, blockUnit, '#e8833a',\n                        '#f8d4b8');\n                }\n\n                // 粒子\n                drawParticles(ctx);\n\n                // 标签\n                ctx.fillStyle = '#4a3728';\n                ctx.font = `bold ${Math.max(11,canvasWidth/48)}px \"${getFontFamily()}\"`;\n                ctx.textAlign = 'center';\n                ctx.fillText('⚖️ 天平', cx, baseY + baseHeight + 18);\n\n                // 差值指示箭头\n                if (currentLevel < levels.length && !levelCompleted) {\n                    const assetVal = getSliderValue('asset');\n                    const totalRight = getSliderValue('liability') + getSliderValue('equity');\n                    const diff = assetVal - totalRight;\n                    if (Math.abs(diff) > config.balanceThreshold) {\n                        const arrowY = baseY + baseHeight + 36;\n                        ctx.fillStyle = diff > 0 ? '#4a90d9' : '#e8833a';\n                        ctx.font = `${Math.max(10,canvasWidth/50)}px \"${getFontFamily()}\"`;\n                        if (diff > 0) {\n                            ctx.fillText('⬅ 左边太重（资产过多）', cx, arrowY);\n                        } else {\n                            ctx.fillText('右边太重（负债+权益过多）➡', cx, arrowY);\n                        }\n                    }\n                }\n            }\n\n            function drawPan(panX, panY, panWidth, panHeight, colorTop, colorBottom, label) {\n                // 托盘主体\n                const grad = ctx.createLinearGradient(panX, panY, panX, panY + panHeight);\n                grad.addColorStop(0, colorTop);\n                grad.addColorStop(1, colorBottom);\n                ctx.fillStyle = grad;\n                ctx.beginPath();\n                const r = 6;\n                ctx.moveTo(panX - panWidth / 2 + r, panY);\n                ctx.lineTo(panX + panWidth / 2 - r, panY);\n                ctx.arcTo(panX + panWidth / 2, panY, panX + panWidth / 2, panY + r, r);\n                ctx.lineTo(panX + panWidth / 2, panY + panHeight - r);\n                ctx.arcTo(panX + panWidth / 2, panY + panHeight, panX + panWidth / 2 - r, panY + panHeight, r);\n                ctx.lineTo(panX - panWidth / 2 + r, panY + panHeight);\n                ctx.arcTo(panX - panWidth / 2, panY + panHeight, panX - panWidth / 2, panY + panHeight - r, r);\n                ctx.lineTo(panX - panWidth / 2, panY + r);\n                ctx.arcTo(panX - panWidth / 2, panY, panX - panWidth / 2 + r, panY, r);\n                ctx.closePath();\n                ctx.fill();\n                ctx.strokeStyle = 'rgba(0,0,0,0.3)';\n                ctx.lineWidth = 2;\n                ctx.stroke();\n\n                // 标签\n                ctx.fillStyle = '#fff';\n                ctx.font = `bold ${Math.max(9,canvasWidth/56)}px \"${getFontFamily()}\"`;\n                ctx.textAlign = 'center';\n                ctx.fillText(label, panX, panY + panHeight / 2 + 4);\n            }\n\n            function drawBlocksInPan(panX, panY, panWidth, panHeight, totalValue, blockUnit, color, lightColor) {\n                if (totalValue <= 0) return;\n                const maxBlocks = 12;\n                const blockCount = Math.min(maxBlocks, Math.max(1, Math.round(totalValue / blockUnit)));\n                const blockW = Math.max(8, (panWidth - 16) / 4);\n                const blockH = Math.max(5, Math.min(panHeight * 0.5, 14));\n                const startX = panX - (Math.min(blockCount, 4) * (blockW + 3)) / 2 + blockW / 2;\n                const baseY = panY - blockH - 4;\n\n                for (let i = 0; i < blockCount; i++) {\n                    const col = i % 4;\n                    const row = Math.floor(i / 4);\n                    const bx = startX + col * (blockW + 3);\n                    const by = baseY - row * (blockH + 3);\n                    if (by < panY - panHeight * 1.8) break; // 不超过托盘上方太多\n\n                    ctx.fillStyle = lightColor;\n                    ctx.fillRect(bx - blockW / 2, by - blockH / 2, blockW, blockH);\n                    ctx.strokeStyle = color;\n                    ctx.lineWidth = 1.5;\n                    ctx.strokeRect(bx - blockW / 2, by - blockH / 2, blockW, blockH);\n                    // 高光\n                    ctx.fillStyle = 'rgba(255,255,255,0.5)';\n                    ctx.fillRect(bx - blockW / 2 + 1, by - blockH / 2 + 1, blockW - 2, blockH / 3);\n                }\n            }\n\n            function getFontFamily() {\n                return \"'PingFang SC','Noto Sans SC','Microsoft YaHei','Helvetica Neue',sans-serif\";\n            }\n\n            // ============ 获取滑块值 ============\n            function getSliderValue(type) {\n                const slider = document.getElementById('slider-' + type);\n                if (!slider) return levels[currentLevel]?.[type + 'Value'] || 0;\n                return parseInt(slider.value);\n            }\n\n            // ============ 更新等式显示 ============\n            function updateEquation() {\n                if (currentLevel >= levels.length) return;\n                const assetVal = getSliderValue('asset');\n                const liabilityVal = getSliderValue('liability');\n                const equityVal = getSliderValue('equity');\n                const totalRight = liabilityVal + equityVal;\n                const diff = assetVal - totalRight;\n\n                eqAsset.textContent = assetVal;\n                eqLiability.textContent = liabilityVal;\n                eqEquity.textContent = equityVal;\n\n                const absDiff = Math.abs(diff);\n                if (absDiff <= config.balanceThreshold) {\n                    diffIndicator.textContent = absDiff === 0 ? '✨ 完美平衡!' : '✅ 已平衡!';\n                    diffIndicator.className = 'diff-indicator balanced-ok';\n                    equationDisplay.classList.add('balanced');\n                } else {\n                    diffIndicator.textContent = '差额: ' + absDiff;\n                    diffIndicator.className = 'diff-indicator unbalanced';\n                    equationDisplay.classList.remove('balanced');\n                }\n\n                // 更新目标角度\n                const maxValForAngle = Math.max(assetVal, totalRight, 200);\n                const normalizedDiff = diff / maxValForAngle;\n                const maxAngle = Math.PI / 7;\n                targetBeamAngle = Math.max(-maxAngle, Math.min(maxAngle, normalizedDiff * maxAngle * 3));\n\n                // 检查平衡\n                if (absDiff <= config.balanceThreshold && !levelCompleted && gameActive) {\n                    onLevelComplete(absDiff);\n                }\n            }\n\n            // ============ 关卡完成 ============\n            function onLevelComplete(absDiff) {\n                levelCompleted = true;\n                const elapsed = (Date.now() - levelStartTime) / 1000;\n                let points = config.correctPoints;\n                if (elapsed < 30) points += config.speedBonus;\n                if (absDiff === 0) points += 5;\n                totalScore += points;\n                scoreDisplay.textContent = totalScore;\n\n                // 粒子\n                const cx = canvasWidth / 2;\n                const cy = canvasHeight * 0.38;\n                spawnParticles(cx, cy, 50, '#ffd700');\n                spawnParticles(cx - 80, cy + 30, 25, '#43a87a');\n                spawnParticles(cx + 80, cy + 30, 25, '#4a90d9');\n                balanceGlow = 1;\n\n                // 成就\n                if (currentLevel === 0 && !achievements['first_balance']) {\n                    achievements['first_balance'] = true;\n                    setTimeout(() => showToast('🏆 成就解锁：初次平衡！', 'success'), 400);\n                }\n                if (elapsed < 30 && !achievements['speed_demon']) {\n                    achievements['speed_demon'] = true;\n                    setTimeout(() => showToast('⚡ 成就解锁：闪电速度！', 'success'), 800);\n                }\n                if (absDiff === 0 && !achievements['perfect']) {\n                    achievements['perfect'] = true;\n                    setTimeout(() => showToast('🌟 成就解锁：完美平衡！', 'success'), 1200);\n                }\n\n                if (timerInterval) clearInterval(timerInterval);\n\n                const lv = levels[currentLevel];\n                showToast(\n                    `🎉 太棒了！${lv.name}完成！+${points}分`,\n                    'success'\n                );\n\n                // 自动进入下一关\n                if (currentLevel < levels.length - 1) {\n                    setTimeout(() => {\n                        currentLevel++;\n                        initLevel();\n                    }, 2000);\n                } else {\n                    // 全部完成\n                    if (!achievements['master']) {\n                        achievements['master'] = true;\n                        setTimeout(() => showToast('💪 成就解锁：奶茶大师！全部关卡完成！', 'success'), 1600);\n                    }\n                    setTimeout(() => {\n                        showToast('🏁 恭喜！所有关卡挑战完成！总分：' + totalScore + '分', 'success');\n                    }, 2000);\n                }\n            }\n\n            // ============ 初始化关卡 ============\n            function initLevel() {\n                if (currentLevel >= levels.length) {\n                    // 全部完成，显示总结\n                    currentLevel = 0;\n                    totalScore = 0;\n                    scoreDisplay.textContent = '0';\n                    achievements = {};\n                    initLevel();\n                    return;\n                }\n\n                levelCompleted = false;\n                const lv = levels[currentLevel];\n                levelStartTime = Date.now();\n                balanceGlow = 0;\n                particles = [];\n                beamAngle = 0;\n                targetBeamAngle = 0;\n\n                // 更新badge\n                levelBadge.textContent = lv.icon + ' 关卡 ' + (currentLevel + 1) + '/3: ' + lv.name;\n\n                // 构建滑块HTML\n                slidersSection.innerHTML = '';\n\n                // 资产滑块\n                slidersSection.appendChild(createSliderRow('asset', '资产', lv.assetValue, lv.assetLocked, lv.assetRange,\n                    lv.assetDetails, 'asset-row', 'asset-label', 'asset-dot', 'asset-slider', 'asset-val'));\n\n                // 负债滑块\n                slidersSection.appendChild(createSliderRow('liability', '负债', lv.liabilityValue, lv.liabilityLocked,\n                    lv.liabilityRange, lv.liabilityDetails, 'liability-row', 'liability-label', 'liability-dot',\n                    'liability-slider', 'liability-val'));\n\n                // 所有者权益滑块\n                slidersSection.appendChild(createSliderRow('equity', '所有者权益', lv.equityValue, lv.equityLocked,\n                    lv.equityRange, lv.equityDetails, 'equity-row', 'equity-label', 'equity-dot', 'equity-slider',\n                    'equity-val'));\n\n                // 绑定滑块事件\n                ['asset', 'liability', 'equity'].forEach(type => {\n                    const slider = document.getElementById('slider-' + type);\n                    const display = document.getElementById('display-' + type);\n                    if (slider && display) {\n                        slider.addEventListener('input', function() {\n                            display.textContent = this.value + ' 元';\n                            updateEquation();\n                        });\n                    }\n                });\n\n                updateEquation();\n                updateTimer();\n                if (timerInterval) clearInterval(timerInterval);\n                timerInterval = setInterval(updateTimer, 1000);\n\n                // 显示关卡故事\n                setTimeout(() => {\n                    if (!levelCompleted && gameActive) {\n                        showToast('📖 ' + lv.story.substring(0, 40) + '...', '');\n                    }\n                }, 500);\n\n                resizeCanvas();\n            }\n\n            function createSliderRow(type, label, value, locked, range, details, rowClass, labelClass, dotClass,\n            sliderClass, valClass) {\n                const div = document.createElement('div');\n                div.className = 'slider-row ' + rowClass + (locked ? ' locked' : '');\n                div.innerHTML = `\n                    <span class=\"slider-label ${labelClass}\">\n                        <span class=\"slider-dot ${dotClass}\"></span>${label}\n                    </span>\n                    <div class=\"slider-input-wrap\">\n                        <input type=\"range\" id=\"slider-${type}\" class=\"${sliderClass}\"\n                            min=\"${range[0]}\" max=\"${range[1]}\" value=\"${value}\" step=\"10\"\n                            ${locked ? 'disabled' : ''}>\n                    </div>\n                    <span class=\"slider-value-display ${valClass}\" id=\"display-${type}\">${value} 元</span>\n                    <span style=\"font-size:0.7rem;color:#999;flex-shrink:0;max-width:70px;text-align:right;line-height:1.2;\">${details}</span>\n                `;\n                return div;\n            }\n\n            function updateTimer() {\n                if (!gameActive || levelCompleted) return;\n                const elapsed = Math.floor((Date.now() - levelStartTime) / 1000);\n                const mins = Math.floor(elapsed / 60);\n                const secs = elapsed % 60;\n                timerDisplay.textContent = String(mins).padStart(2, '0') + ':' + String(secs).padStart(2, '0');\n            }\n\n            // ============ 游戏循环 ============\n            function gameLoop() {\n                if (!gameActive && particles.length === 0 && balanceGlow < 0.005) {\n                    // 游戏未激活且无动画，降低刷新率\n                    if (currentLevel < levels.length && !levelCompleted) {\n                        drawBalance();\n                    }\n                    requestAnimationFrame(() => setTimeout(() => gameLoop(), 200));\n                    return;\n                }\n\n                // 平滑过渡角度\n                beamAngle += (targetBeamAngle - beamAngle) * 0.12;\n                if (Math.abs(targetBeamAngle - beamAngle) < 0.0005) beamAngle = targetBeamAngle;\n\n                // 衰减光晕\n                if (balanceGlow > 0.001) balanceGlow *= 0.94;\n                else balanceGlow = 0;\n\n                updateParticles();\n                drawBalance();\n                requestAnimationFrame(gameLoop);\n            }\n\n            // ============ 全局startGame函数 ============\n            window.startGame = function() {\n                startOverlay.classList.add('hidden');\n                gameActive = true;\n                currentLevel = 0;\n                totalScore = 0;\n                achievements = {};\n                scoreDisplay.textContent = '0';\n                levelCompleted = false;\n                balanceGlow = 0;\n                particles = [];\n                beamAngle = 0;\n                targetBeamAngle = 0;\n                initLevel();\n                if (timerInterval) clearInterval(timerInterval);\n                timerInterval = setInterval(updateTimer, 1000);\n                resizeCanvas();\n                showToast('🧋 开始挑战！调整滑块让天平平衡吧~', '');\n            };\n\n            window.resetLevel = function() {\n                if (!gameActive || currentLevel >= levels.length) return;\n                levelCompleted = false;\n                const lv = levels[currentLevel];\n                levelStartTime = Date.now();\n                balanceGlow = 0;\n                particles = [];\n                beamAngle = 0;\n                targetBeamAngle = 0;\n\n                // 重置滑块\n                ['asset', 'liability', 'equity'].forEach(type => {\n                    const slider = document.getElementById('slider-' + type);\n                    const display = document.getElementById('display-' + type);\n                    if (slider && display) {\n                        slider.value = lv[type + 'Value'];\n                        display.textContent = lv[type + 'Value'] + ' 元';\n                    }\n                });\n                updateEquation();\n                showToast('🔄 已重置，再试一次吧！', '');\n            };\n\n            window.showHint = function() {\n                if (!gameActive || currentLevel >= levels.length || levelCompleted) return;\n                const lv = levels[currentLevel];\n                showToast('💡 ' + lv.hint, '');\n            };\n\n            // 暴露其他可能需要的函数到window\n            window.updateEquation = updateEquation;\n\n            // ============ 初始绘制 ============\n            drawBalance();\n\n            // ============ 启动游戏循环 ============\n            requestAnimationFrame(gameLoop);\n\n            // ============ 键盘快捷键 ============\n            document.addEventListener('keydown', function(e) {\n                if (!gameActive || levelCompleted || currentLevel >= levels.length) return;\n                const lv = levels[currentLevel];\n                let type = null;\n                if (e.key === 'a' || e.key === 'A') type = 'asset';\n                if (e.key === 'l' || e.key === 'L') type = 'liability';\n                if (e.key === 'e' || e.key === 'E') type = 'equity';\n                if (!type) return;\n                if (lv[type + 'Locked']) return;\n                const slider = document.getElementById('slider-' + type);\n                if (!slider) return;\n                const step = e.shiftKey ? 50 : 10;\n                if (e.key === e.key.toUpperCase() || e.shiftKey) {\n                    // 大写或shift = 增加\n                    slider.value = Math.min(parseInt(slider.max), parseInt(slider.value) + step);\n                } else {\n                    slider.value = Math.max(parseInt(slider.min), parseInt(slider.value) - step);\n                }\n                const display = document.getElementById('display-' + type);\n                if (display) display.textContent = slider.value + ' 元';\n                updateEquation();\n                slider.dispatchEvent(new Event('input'));\n            });\n\n            console.log('🧋 奶茶店恒等式平衡挑战已就绪！');\n            console.log('   - 点击\"开始挑战\"按钮启动游戏');\n            console.log('   - 调整滑块使资产 = 负债 + 所有者权益');\n            console.log('   - 键盘快捷键: A/L/E 调整对应滑块 (Shift+字母=增加)');\n            console.log('   - 3个关卡等你来挑战！');\n        });\n    </script>\n</body>\n</html>",
+        "widgetType": "game",
+        "widgetConfig": {
+          "type": "game",
+          "gameType": "puzzle",
+          "description": "学生通过拖动滑块调整奶茶店资产、负债和所有者权益，使会计恒等式平衡",
+          "scoring": {
+            "correctPoints": 10,
+            "speedBonus": 5
+          },
+          "levels": 3,
+          "achievements": [
+            {
+              "id": "first_balance",
+              "name": "初次平衡",
+              "description": "完成第1关",
+              "icon": "🏆"
+            },
+            {
+              "id": "speed_demon",
+              "name": "闪电速度",
+              "description": "30秒内完成任意关卡",
+              "icon": "⚡"
+            },
+            {
+              "id": "perfect",
+              "name": "完美平衡",
+              "description": "差额恰好为0",
+              "icon": "🌟"
+            },
+            {
+              "id": "master",
+              "name": "奶茶大师",
+              "description": "完成全部3关",
+              "icon": "💪"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scene_qfGBYt5yud",
+      "stageId": "UgQWJq0Pn9",
+      "title": "借贷记账法与会计分录",
+      "order": 4,
+      "actions": [
+        {
+          "id": "action_KMMQpEKt",
+          "type": "spotlight",
+          "elementId": "text_hg7GjHVb"
+        },
+        {
+          "id": "action_CDZtcJbH",
+          "type": "speech",
+          "text": "同学们好！今天咱们要攻破会计里最基础的技能——借贷记账法与会计分录。很多同学一听到‘借’和‘贷’就头大，其实它们只是记录方向的小符号，就像奶茶店的招牌，左边写什么、右边写什么，都是有规律的。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/04-scene_qfGBYt5yud-01.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_Mmj9sPxP",
+          "type": "spotlight",
+          "elementId": "text_nQMhL0Lh"
+        },
+        {
+          "id": "action_Sf4LBQji",
+          "type": "speech",
+          "text": "先看记账规则的核心：记住一句话，‘资产增加记借方，负债增加记贷方’。这就像奶茶店的库存，原材料多了，是资产增加，就要放在借方。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/04-scene_qfGBYt5yud-02.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_KoSeJmqR",
+          "type": "spotlight",
+          "elementId": "text_UVSfRY5m"
+        },
+        {
+          "id": "action_IUYhbhLN",
+          "type": "speech",
+          "text": "具体来说，资产类账户，比如现金、原材料，增加了就记在借方，所以箭头指向‘借’。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/04-scene_qfGBYt5yud-03.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_aIl9vf2o",
+          "type": "spotlight",
+          "elementId": "text_cdqMFjYL"
+        },
+        {
+          "id": "action_4nN-jHpY",
+          "type": "speech",
+          "text": "而负债类账户，比如应付账款、银行借款，增加了就记在贷方，箭头指向‘贷’。一借一贷，金额相等，这就是借贷平衡的奥妙。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/04-scene_qfGBYt5yud-04.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_bM7QzH2q",
+          "type": "spotlight",
+          "elementId": "text_DdxB6yG9"
+        },
+        {
+          "id": "action_21mFEAEE",
+          "type": "speech",
+          "text": "光有规则还不够，咱们得会写分录。标准的会计分录格式就像这样：日期、借方科目、贷方科目、金额，排列得清清楚楚。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/04-scene_qfGBYt5yud-05.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_w4ZlKnJ-",
+          "type": "spotlight",
+          "elementId": "text_HSI9gp7E"
+        },
+        {
+          "id": "action_lLqYvgI0",
+          "type": "speech",
+          "text": "来看一个奶茶店的真实业务：某天，店里用现金1000元买了一批牛奶粉。牛奶粉是原材料，属于资产，增加了，所以记借方；现金减少了，也是资产，但减少要记贷方。所以分录是：借原材料1000元，贷库存现金1000元。短短两行，业务就记完了，是不是挺简单？",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/04-scene_qfGBYt5yud-06.m4a",
+          "voice": "Tingting"
+        }
+      ],
+      "outlineId": "scene_4",
+      "createdAt": 1783425513663,
+      "updatedAt": 1783425513663,
+      "type": "slide",
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "-ydnKxBgd0GnWlm8gye3W",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#5b9bd5",
+              "#ed7d31",
+              "#a5a5a5",
+              "#ffc000",
+              "#4472c4"
+            ],
+            "fontColor": "#333333",
+            "fontName": "Microsoft YaHei",
+            "outline": {
+              "color": "#d14424",
+              "width": 2,
+              "style": "solid"
+            },
+            "shadow": {
+              "h": 0,
+              "v": 0,
+              "blur": 10,
+              "color": "#000000"
+            }
+          },
+          "elements": [
+            {
+              "id": "text_hg7GjHVb",
+              "type": "text",
+              "left": 60,
+              "top": 40,
+              "width": 880,
+              "height": 70,
+              "content": "<p style=\"font-size:32px;\"><strong>借贷记账法与会计分录</strong></p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#2c3e50",
+              "rotate": 0
+            },
+            {
+              "id": "shape_vPb36KXG",
+              "type": "shape",
+              "left": 70,
+              "top": 120,
+              "width": 860,
+              "height": 3,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#3498db",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "text_nQMhL0Lh",
+              "type": "text",
+              "left": 60,
+              "top": 150,
+              "width": 180,
+              "height": 49,
+              "content": "<p style=\"font-size:18px;\"><strong>记账规则</strong></p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#34495e",
+              "rotate": 0
+            },
+            {
+              "id": "shape_LeBEQ_xd",
+              "type": "shape",
+              "left": 60,
+              "top": 199,
+              "width": 200,
+              "height": 80,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#e3f2fd",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "shape_jft4SMwX",
+              "type": "shape",
+              "left": 290,
+              "top": 199,
+              "width": 200,
+              "height": 80,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#e8f5e9",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "text_UVSfRY5m",
+              "type": "text",
+              "left": 80,
+              "top": 215,
+              "width": 160,
+              "height": 49,
+              "content": "<p style=\"font-size:18px; text-align:center;\">资产↑ → 借</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#1565c0",
+              "rotate": 0
+            },
+            {
+              "id": "text_cdqMFjYL",
+              "type": "text",
+              "left": 310,
+              "top": 215,
+              "width": 160,
+              "height": 49,
+              "content": "<p style=\"font-size:18px; text-align:center;\">负债↑ → 贷</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#2e7d32",
+              "rotate": 0
+            },
+            {
+              "id": "shape__G47Y7b0",
+              "type": "shape",
+              "left": 60,
+              "top": 299,
+              "width": 430,
+              "height": 130,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#f5f5f5",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "text_DdxB6yG9",
+              "type": "text",
+              "left": 80,
+              "top": 323,
+              "width": 390,
+              "height": 82,
+              "content": "<p style=\"font-size:20px;\"><strong>会计分录格式</strong></p><p style=\"font-size:18px;\">日期　　借方科目　　贷方科目　　金额</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#333333",
+              "rotate": 0
+            },
+            {
+              "id": "shape_wRo1wzoF",
+              "type": "shape",
+              "left": 510,
+              "top": 199,
+              "width": 430,
+              "height": 250,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#fffde7",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "text_HSI9gp7E",
+              "type": "text",
+              "left": 530,
+              "top": 253,
+              "width": 390,
+              "height": 142,
+              "content": "<p style=\"font-size:20px;\"><strong>业务示例</strong></p><p style=\"font-size:18px;\">某日，奶茶店用现金1,000元购买牛奶粉</p><p style=\"font-size:18px;\">借：原材料　　 1,000</p><p style=\"font-size:18px;\">　　贷：库存现金　 1,000</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#333333",
+              "rotate": 0
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#f7f9fc"
+          }
+        }
+      }
+    },
+    {
+      "id": "scene_OobAQZzK5Q",
+      "stageId": "UgQWJq0Pn9",
+      "title": "凭证与账簿：留下记录",
+      "order": 5,
+      "actions": [
+        {
+          "id": "action_9zTe_1VT",
+          "type": "spotlight",
+          "elementId": "text_vZhr0qaa"
+        },
+        {
+          "id": "action_CQ4N2OpX",
+          "type": "speech",
+          "text": "好啦，我们接着来看会计里特别实在的两个东西——凭证和账簿。它们就像做生意留下的脚印，每一笔都清清楚楚，有据可查。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/05-scene_OobAQZzK5Q-01.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_rjajJ3Hj",
+          "type": "spotlight",
+          "elementId": "text_ba47Ou2h"
+        },
+        {
+          "id": "action_hfwFte9Y",
+          "type": "speech",
+          "text": "先看这个重要区别：原始凭证，比如买奶茶的发票、小卖部的进货单，那是业务发生时自带的证明，会计拿到手就直接用。记账凭证呢，是我们会计自己根据原始凭证填的单据，上面会写明借什么、贷什么，把经济业务翻译成会计语言。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/05-scene_OobAQZzK5Q-02.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_bYMydCXz",
+          "type": "spotlight",
+          "elementId": "text_LR-xKFXy"
+        },
+        {
+          "id": "action_r_vZCRLn",
+          "type": "speech",
+          "text": "有了凭证，下一步就是登记到账簿里。账簿主要分三类，大家看：日记账、总分类账和明细账。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/05-scene_OobAQZzK5Q-03.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_32m2ExBv",
+          "type": "laser",
+          "elementId": "text_ixcy_VXR"
+        },
+        {
+          "id": "action_nJjU82Ss",
+          "type": "speech",
+          "text": "日记账，就像我们记手账一样，按时间顺序一笔一笔地登记，哪天发生了什么事儿都看得清清楚楚。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/05-scene_OobAQZzK5Q-04.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_HsW__kVP",
+          "type": "laser",
+          "elementId": "text_h7sMM3tQ"
+        },
+        {
+          "id": "action_7vtqow6N",
+          "type": "speech",
+          "text": "总分类账呢，是按会计科目汇总，能一眼看出整个小卖部的资产、负债、收入这些大数。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/05-scene_OobAQZzK5Q-05.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_KdHJxz_8",
+          "type": "laser",
+          "elementId": "text_OVHyc0vJ"
+        },
+        {
+          "id": "action_r2BCj7x0",
+          "type": "speech",
+          "text": "明细账是对总账的补充，比如咱们进了矿泉水、又卖了糖果，明细账里会记清楚每一类商品的数量、金额，方便对账。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/05-scene_OobAQZzK5Q-06.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_Fhzpa9Tt",
+          "type": "spotlight",
+          "elementId": "text_ba47Ou2h"
+        },
+        {
+          "id": "action_CqSowqgi",
+          "type": "speech",
+          "text": "我举个咱小卖部的例子吧：今天进了三箱矿泉水，有进货单，那就是原始凭证。会计根据它填一张记账凭证：借库存商品，贷银行存款。然后登记到库存商品明细账和银行存款日记账里，凭证到账簿的这条线就通了，简单吧？好，这个知识点我们就掌握到这里，接着往下走。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/05-scene_OobAQZzK5Q-07.m4a",
+          "voice": "Tingting"
+        }
+      ],
+      "outlineId": "scene_5",
+      "createdAt": 1783425649558,
+      "updatedAt": 1783425649558,
+      "type": "slide",
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "47ZnTwxV2Cx_W13Bw9m5P",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#5b9bd5",
+              "#ed7d31",
+              "#a5a5a5",
+              "#ffc000",
+              "#4472c4"
+            ],
+            "fontColor": "#333333",
+            "fontName": "Microsoft YaHei",
+            "outline": {
+              "color": "#d14424",
+              "width": 2,
+              "style": "solid"
+            },
+            "shadow": {
+              "h": 0,
+              "v": 0,
+              "blur": 10,
+              "color": "#000000"
+            }
+          },
+          "elements": [
+            {
+              "id": "text_vZhr0qaa",
+              "type": "text",
+              "left": 80,
+              "top": 50,
+              "width": 840,
+              "height": 70,
+              "content": "<p style=\"font-size:32px;text-align:center;\"><strong>凭证与账簿：留下记录</strong></p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#333333",
+              "rotate": 0
+            },
+            {
+              "id": "text_ba47Ou2h",
+              "type": "text",
+              "left": 80,
+              "top": 140,
+              "width": 840,
+              "height": 52,
+              "content": "<p style=\"font-size:20px;text-align:center;\">原始凭证是业务证明，记账凭证是会计自己写的单据</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#666666",
+              "rotate": 0
+            },
+            {
+              "id": "shape_ziTBCB38",
+              "type": "shape",
+              "left": 70,
+              "top": 210,
+              "width": 420,
+              "height": 140,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#FFF3E0",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "shape_SRe8KH6x",
+              "type": "shape",
+              "left": 510,
+              "top": 210,
+              "width": 420,
+              "height": 140,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#E3F2FD",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "text_rD_HAAdH",
+              "type": "text",
+              "left": 90,
+              "top": 239,
+              "width": 380,
+              "height": 82,
+              "content": "<p style=\"font-size:20px;text-align:center;\"><strong>原始凭证</strong></p><p style=\"font-size:16px;text-align:center;\">发票、收据等业务证明</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#333333",
+              "rotate": 0
+            },
+            {
+              "id": "text_h3QZNuu5",
+              "type": "text",
+              "left": 530,
+              "top": 239,
+              "width": 380,
+              "height": 82,
+              "content": "<p style=\"font-size:20px;text-align:center;\"><strong>记账凭证</strong></p><p style=\"font-size:16px;text-align:center;\">会计根据原始凭证填制</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#333333",
+              "rotate": 0
+            },
+            {
+              "id": "line_ivc1RRPr",
+              "type": "line",
+              "left": 490,
+              "top": 280,
+              "width": 3,
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                20,
+                0
+              ],
+              "style": "solid",
+              "color": "#FFB74D",
+              "points": [
+                "",
+                "arrow"
+              ],
+              "rotate": 0
+            },
+            {
+              "id": "line_2gWTIcpC",
+              "type": "line",
+              "left": 720,
+              "top": 350,
+              "width": 2,
+              "start": [
+                0,
+                0
+              ],
+              "end": [
+                0,
+                40
+              ],
+              "style": "dashed",
+              "color": "#90A4AE",
+              "points": [
+                "",
+                ""
+              ],
+              "rotate": 0
+            },
+            {
+              "id": "text_LR-xKFXy",
+              "type": "text",
+              "left": 70,
+              "top": 390,
+              "width": 860,
+              "height": 46,
+              "content": "<p style=\"font-size:16px;text-align:center;color:#666666;\">账簿分为三类：日记账、总分类账、明细账</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#666666",
+              "rotate": 0
+            },
+            {
+              "id": "shape_LPmKmpY9",
+              "type": "shape",
+              "left": 95,
+              "top": 460,
+              "width": 250,
+              "height": 100,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#E8F5E9",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "shape_wszCyBRw",
+              "type": "shape",
+              "left": 375,
+              "top": 460,
+              "width": 250,
+              "height": 100,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#E8F5E9",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "shape_kbOFZoBH",
+              "type": "shape",
+              "left": 655,
+              "top": 460,
+              "width": 250,
+              "height": 100,
+              "path": "M 0 0 L 1 0 L 1 1 L 0 1 Z",
+              "viewBox": [
+                1,
+                1
+              ],
+              "fill": "#E8F5E9",
+              "fixedRatio": false,
+              "rotate": 0
+            },
+            {
+              "id": "text_ixcy_VXR",
+              "type": "text",
+              "left": 115,
+              "top": 484,
+              "width": 210,
+              "height": 52,
+              "content": "<p style=\"font-size:20px;text-align:center;\"><strong>日记账</strong></p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#2E7D32",
+              "rotate": 0
+            },
+            {
+              "id": "text_h7sMM3tQ",
+              "type": "text",
+              "left": 395,
+              "top": 484,
+              "width": 210,
+              "height": 52,
+              "content": "<p style=\"font-size:20px;text-align:center;\"><strong>总分类账</strong></p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#2E7D32",
+              "rotate": 0
+            },
+            {
+              "id": "text_OVHyc0vJ",
+              "type": "text",
+              "left": 675,
+              "top": 484,
+              "width": 210,
+              "height": 52,
+              "content": "<p style=\"font-size:20px;text-align:center;\"><strong>明细账</strong></p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#2E7D32",
+              "rotate": 0
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      }
+    },
+    {
+      "id": "scene_8d1HXHt9Qu",
+      "stageId": "UgQWJq0Pn9",
+      "title": "财务报表长什么样？",
+      "order": 6,
+      "actions": [
+        {
+          "id": "action_4XYwb_yr",
+          "type": "spotlight",
+          "elementId": "text_cZAWb4k2"
+        },
+        {
+          "id": "action_mOlpI9jM",
+          "type": "speech",
+          "text": "来，同学们，咱们今天一起看看奶茶店月末的财务报表到底长什么样！",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/06-scene_8d1HXHt9Qu-01.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_b5DA5wT0",
+          "type": "spotlight",
+          "elementId": "text_O3ktB7d1"
+        },
+        {
+          "id": "action_98OldznE",
+          "type": "speech",
+          "text": "其实很简单，就这两张表：资产负债表和利润表，一点就通！",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/06-scene_8d1HXHt9Qu-02.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_vq8wMj21",
+          "type": "spotlight",
+          "elementId": "text_-hQYO13g"
+        },
+        {
+          "id": "action_xgnKigLR",
+          "type": "speech",
+          "text": "先看这张资产负债表，它拍的是6月30日这一天奶茶店的快照，告诉我们店里有哪些资产、欠了多少债、老板真正投了多少钱。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/06-scene_8d1HXHt9Qu-03.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_hgRp-vcQ",
+          "type": "spotlight",
+          "elementId": "table_jeLS6GJT"
+        },
+        {
+          "id": "action_1ynEHmbH",
+          "type": "speech",
+          "text": "抬头看，左边是资产类，比如现金、存货、设备；右边是负债和所有者权益，像应付给牛奶店的钱，还有王老板投的资本。两边合计数一定相等，这就是会计的平衡。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/06-scene_8d1HXHt9Qu-04.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_nK-f7P4A",
+          "type": "spotlight",
+          "elementId": "text_ufz925Ni"
+        },
+        {
+          "id": "action_ZujC695F",
+          "type": "speech",
+          "text": "再看利润表，它就像一段小视频，记录整个6月份咱们赚了多少钱、花了多少成本费用，最后算出净利润。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/06-scene_8d1HXHt9Qu-05.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_PDQPgs3R",
+          "type": "spotlight",
+          "elementId": "table_EtoX1tT8"
+        },
+        {
+          "id": "action_IpDZbAhw",
+          "type": "speech",
+          "text": "从上往下看，收入减去成本、人工、租金这些费用，得到的净利润是1000元，这就是奶茶店这个月真正赚到的。",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/06-scene_8d1HXHt9Qu-06.m4a",
+          "voice": "Tingting"
+        },
+        {
+          "id": "action_0jy7_qxd",
+          "type": "spotlight",
+          "elementId": "text_grpdUczr"
+        },
+        {
+          "id": "action_O2GhQQRg",
+          "type": "speech",
+          "text": "注意啦！这个1000元净利润会直接加到资产负债表的所有者权益里的“未分配利润”，让报表左右两边永远相等。两表的关系就是这么扣在一起的，明白了吗？",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/06-scene_8d1HXHt9Qu-07.m4a",
+          "voice": "Tingting"
+        }
+      ],
+      "outlineId": "scene_6",
+      "createdAt": 1783425845545,
+      "updatedAt": 1783425845545,
+      "type": "slide",
+      "content": {
+        "type": "slide",
+        "canvas": {
+          "id": "-ZaQ7NPbLjBYhsqCUo6Ut",
+          "viewportSize": 1000,
+          "viewportRatio": 0.5625,
+          "theme": {
+            "backgroundColor": "#ffffff",
+            "themeColors": [
+              "#5b9bd5",
+              "#ed7d31",
+              "#a5a5a5",
+              "#ffc000",
+              "#4472c4"
+            ],
+            "fontColor": "#333333",
+            "fontName": "Microsoft YaHei",
+            "outline": {
+              "color": "#d14424",
+              "width": 2,
+              "style": "solid"
+            },
+            "shadow": {
+              "h": 0,
+              "v": 0,
+              "blur": 10,
+              "color": "#000000"
+            }
+          },
+          "elements": [
+            {
+              "id": "text_cZAWb4k2",
+              "type": "text",
+              "left": 60,
+              "top": 50,
+              "width": 880,
+              "height": 70,
+              "content": "<p style=\"font-size:32px; text-align:center;\"><strong>奶茶店月末财务报表</strong></p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#333333",
+              "rotate": 0
+            },
+            {
+              "id": "text_O3ktB7d1",
+              "type": "text",
+              "left": 60,
+              "top": 130,
+              "width": 880,
+              "height": 46,
+              "content": "<p style=\"font-size:16px; text-align:center; color:#666;\">资产负债表 & 利润表 — 一点就通</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#666666",
+              "rotate": 0
+            },
+            {
+              "id": "text_-hQYO13g",
+              "type": "text",
+              "left": 60,
+              "top": 186,
+              "width": 400,
+              "height": 49,
+              "content": "<p style=\"font-size:18px; text-align:center;\"><strong>资产负债表（6月30日）</strong></p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#2c3e50",
+              "rotate": 0
+            },
+            {
+              "id": "text_ufz925Ni",
+              "type": "text",
+              "left": 540,
+              "top": 186,
+              "width": 400,
+              "height": 49,
+              "content": "<p style=\"font-size:18px; text-align:center;\"><strong>利润表（6月）</strong></p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#2c3e50",
+              "rotate": 0
+            },
+            {
+              "id": "table_jeLS6GJT",
+              "type": "table",
+              "left": 60,
+              "top": 245,
+              "width": 400,
+              "height": 220,
+              "colWidths": [
+                0.65,
+                0.35
+              ],
+              "data": [
+                [
+                  {
+                    "id": "b1",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "项目",
+                    "style": {
+                      "bold": true,
+                      "backcolor": "#f0f0f0",
+                      "fontsize": 14
+                    }
+                  },
+                  {
+                    "id": "b2",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "金额 (元)",
+                    "style": {
+                      "bold": true,
+                      "backcolor": "#f0f0f0",
+                      "fontsize": 14,
+                      "align": "right"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "b3",
+                    "colspan": 2,
+                    "rowspan": 1,
+                    "text": "资产",
+                    "style": {
+                      "bold": true,
+                      "backcolor": "#e6f2ff",
+                      "fontsize": 14
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "b4",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "现金",
+                    "style": {
+                      "fontsize": 14
+                    }
+                  },
+                  {
+                    "id": "b5",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "2,000",
+                    "style": {
+                      "fontsize": 14,
+                      "align": "right"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "b6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "存货",
+                    "style": {
+                      "fontsize": 14
+                    }
+                  },
+                  {
+                    "id": "b7",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "3,000",
+                    "style": {
+                      "fontsize": 14,
+                      "align": "right"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "b8",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "资产总计",
+                    "style": {
+                      "bold": true,
+                      "fontsize": 14
+                    }
+                  },
+                  {
+                    "id": "b9",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "5,000",
+                    "style": {
+                      "bold": true,
+                      "fontsize": 14,
+                      "align": "right"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "b10",
+                    "colspan": 2,
+                    "rowspan": 1,
+                    "text": "负债",
+                    "style": {
+                      "bold": true,
+                      "backcolor": "#e6ffe6",
+                      "fontsize": 14
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "b11",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "应付账款",
+                    "style": {
+                      "fontsize": 14
+                    }
+                  },
+                  {
+                    "id": "b12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "2,000",
+                    "style": {
+                      "fontsize": 14,
+                      "align": "right"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "b13",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "负债合计",
+                    "style": {
+                      "bold": true,
+                      "fontsize": 14
+                    }
+                  },
+                  {
+                    "id": "b14",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "2,000",
+                    "style": {
+                      "bold": true,
+                      "fontsize": 14,
+                      "align": "right"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "b15",
+                    "colspan": 2,
+                    "rowspan": 1,
+                    "text": "所有者权益",
+                    "style": {
+                      "bold": true,
+                      "backcolor": "#fff9e6",
+                      "fontsize": 14
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "b16",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "投入资本",
+                    "style": {
+                      "fontsize": 14
+                    }
+                  },
+                  {
+                    "id": "b17",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "2,000",
+                    "style": {
+                      "fontsize": 14,
+                      "align": "right"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "b18",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "未分配利润",
+                    "style": {
+                      "fontsize": 14,
+                      "color": "#d9534f"
+                    }
+                  },
+                  {
+                    "id": "b19",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "1,000",
+                    "style": {
+                      "fontsize": 14,
+                      "align": "right",
+                      "color": "#d9534f"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "b20",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "所有者权益合计",
+                    "style": {
+                      "bold": true,
+                      "fontsize": 14
+                    }
+                  },
+                  {
+                    "id": "b21",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "3,000",
+                    "style": {
+                      "bold": true,
+                      "fontsize": 14,
+                      "align": "right"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "b22",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "负债与权益总计",
+                    "style": {
+                      "bold": true,
+                      "fontsize": 14
+                    }
+                  },
+                  {
+                    "id": "b23",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "5,000",
+                    "style": {
+                      "bold": true,
+                      "fontsize": 14,
+                      "align": "right"
+                    }
+                  }
+                ]
+              ],
+              "outline": {
+                "width": 1,
+                "style": "solid",
+                "color": "#d0d0d0"
+              },
+              "rotate": 0
+            },
+            {
+              "id": "table_EtoX1tT8",
+              "type": "table",
+              "left": 540,
+              "top": 245,
+              "width": 400,
+              "height": 150,
+              "colWidths": [
+                0.7,
+                0.3
+              ],
+              "data": [
+                [
+                  {
+                    "id": "p1",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "项目",
+                    "style": {
+                      "bold": true,
+                      "backcolor": "#f0f0f0",
+                      "fontsize": 14
+                    }
+                  },
+                  {
+                    "id": "p2",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "金额 (元)",
+                    "style": {
+                      "bold": true,
+                      "backcolor": "#f0f0f0",
+                      "fontsize": 14,
+                      "align": "right"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "p3",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "营业收入",
+                    "style": {
+                      "fontsize": 14
+                    }
+                  },
+                  {
+                    "id": "p4",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "5,000",
+                    "style": {
+                      "fontsize": 14,
+                      "align": "right"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "p5",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "减：营业成本",
+                    "style": {
+                      "fontsize": 14
+                    }
+                  },
+                  {
+                    "id": "p6",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "3,000",
+                    "style": {
+                      "fontsize": 14,
+                      "align": "right"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "p7",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "毛利",
+                    "style": {
+                      "fontsize": 14
+                    }
+                  },
+                  {
+                    "id": "p8",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "2,000",
+                    "style": {
+                      "fontsize": 14,
+                      "align": "right"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "p9",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "减：费用",
+                    "style": {
+                      "fontsize": 14
+                    }
+                  },
+                  {
+                    "id": "p10",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "1,000",
+                    "style": {
+                      "fontsize": 14,
+                      "align": "right"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "p11",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "净利润",
+                    "style": {
+                      "bold": true,
+                      "fontsize": 14,
+                      "color": "#d9534f"
+                    }
+                  },
+                  {
+                    "id": "p12",
+                    "colspan": 1,
+                    "rowspan": 1,
+                    "text": "1,000",
+                    "style": {
+                      "bold": true,
+                      "fontsize": 14,
+                      "align": "right",
+                      "color": "#d9534f"
+                    }
+                  }
+                ]
+              ],
+              "outline": {
+                "width": 1,
+                "style": "solid",
+                "color": "#d0d0d0"
+              },
+              "rotate": 0
+            },
+            {
+              "id": "text_grpdUczr",
+              "type": "text",
+              "left": 60,
+              "top": 466,
+              "width": 880,
+              "height": 46,
+              "content": "<p style=\"font-size:16px; text-align:center; color:#d9534f;\">📌 净利润 1,000 元 直接增加所有者权益中的未分配利润，两边永远相等！</p>",
+              "defaultFontName": "Microsoft YaHei",
+              "defaultColor": "#d9534f",
+              "rotate": 0
+            }
+          ],
+          "background": {
+            "type": "solid",
+            "color": "#ffffff"
+          }
+        }
+      }
+    },
+    {
+      "id": "scene_Hpzh-Scr8_",
+      "stageId": "UgQWJq0Pn9",
+      "title": "随堂测验：基础会计知多少",
+      "order": 7,
+      "actions": [
+        {
+          "id": "action_EusXAJ69",
+          "type": "speech",
+          "text": "好啦，刚才咱们用奶茶店、小卖部的例子把会计要素和借贷规则都捋了一遍，现在来趁热打铁做个小测验。题目都是刚讲过的内容，别紧张，你肯定能搞定！自己先一条一条试试，做完后我再跟你一起回过头来聊～",
+          "audioUrl": "/demo-audio/UgQWJq0Pn9/07-scene_Hpzh-Scr8_-01.m4a",
+          "voice": "Tingting"
+        }
+      ],
+      "outlineId": "scene_7",
+      "createdAt": 1783425877077,
+      "updatedAt": 1783425877077,
+      "type": "quiz",
+      "content": {
+        "type": "quiz",
+        "questions": [
+          {
+            "id": "q1",
+            "type": "single",
+            "question": "小丽开了一家奶茶店，用自己攒的5万元买了一台封口机。这台封口机在会计上属于什么？",
+            "options": [
+              {
+                "value": "A",
+                "label": "A. 负债"
+              },
+              {
+                "value": "B",
+                "label": "B. 资产"
+              },
+              {
+                "value": "C",
+                "label": "C. 所有者权益"
+              },
+              {
+                "value": "D",
+                "label": "D. 收入"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "封口机是奶茶店拥有和控制的设备，预期能给店里带来未来经济利益，符合资产的定义。负债是欠别人的钱，所有者权益是老板自己的本钱，收入是卖奶茶赚的钱，都不符合封口机的性质。",
+            "points": 10,
+            "hasAnswer": true
+          },
+          {
+            "id": "q2",
+            "type": "single",
+            "question": "关于会计恒等式，以下哪个说法是正确的？",
+            "options": [
+              {
+                "value": "A",
+                "label": "A. 资产 = 负债 - 所有者权益"
+              },
+              {
+                "value": "B",
+                "label": "B. 资产 + 负债 = 所有者权益"
+              },
+              {
+                "value": "C",
+                "label": "C. 资产 = 负债 + 所有者权益"
+              },
+              {
+                "value": "D",
+                "label": "D. 资产 + 所有者权益 = 负债"
+              }
+            ],
+            "answer": [
+              "C"
+            ],
+            "analysis": "会计最基本的恒等式是‘资产 = 负债 + 所有者权益’，表示企业所有的财产（资产）要么是借来的（负债），要么是老板自己投入的（所有者权益）。选项A、B、D的运算符号都错了。",
+            "points": 10,
+            "hasAnswer": true
+          },
+          {
+            "id": "q3",
+            "type": "single",
+            "question": "小卖部向银行借了一笔钱，按借贷记账法，这笔业务会引起负债增加。负债增加应该记在账户的哪一方？",
+            "options": [
+              {
+                "value": "A",
+                "label": "A. 借方"
+              },
+              {
+                "value": "B",
+                "label": "B. 贷方"
+              },
+              {
+                "value": "C",
+                "label": "C. 借方和贷方都可以"
+              },
+              {
+                "value": "D",
+                "label": "D. 根据情况有时借方有时贷方"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "在借贷记账法下，负债类账户增加记贷方，减少记借方。借入银行款项属于负债增加，所以记在贷方。资产类增加才记借方，不要混淆。",
+            "points": 15,
+            "hasAnswer": true
+          },
+          {
+            "id": "q4",
+            "type": "single",
+            "question": "奶茶店收到小明投入的现金2万元作为投资，这笔业务正确的记账方向是？",
+            "options": [
+              {
+                "value": "A",
+                "label": "A. 借：现金，贷：主营业务收入"
+              },
+              {
+                "value": "B",
+                "label": "B. 借：现金，贷：实收资本"
+              },
+              {
+                "value": "C",
+                "label": "C. 借：实收资本，贷：现金"
+              },
+              {
+                "value": "D",
+                "label": "D. 借：主营业务收入，贷：现金"
+              }
+            ],
+            "answer": [
+              "B"
+            ],
+            "analysis": "收到投资者投资，现金（资产）增加记借方，同时老板的本钱（实收资本，所有者权益）增加记贷方。主营业务收入是销售商品赚的钱，不能用于核算投资，所以A和D错；C的借贷方向反了。",
+            "points": 15,
+            "hasAnswer": true
+          },
+          {
+            "id": "q5",
+            "type": "single",
+            "question": "今天奶茶店卖出了100杯奶茶，共收到现金1500元。这1500元在会计要素中属于？",
+            "options": [
+              {
+                "value": "A",
+                "label": "A. 资产"
+              },
+              {
+                "value": "B",
+                "label": "B. 负债"
+              },
+              {
+                "value": "C",
+                "label": "C. 所有者权益"
+              },
+              {
+                "value": "D",
+                "label": "D. 收入"
+              }
+            ],
+            "answer": [
+              "D"
+            ],
+            "analysis": "卖奶茶收到的1500元是日常经营活动带来的经济利益流入，属于收入要素。虽然现金到账了，但那部分现金是资产，但收入的本质是这1500元的来源。题目问的是‘这1500元在要素中属于什么’，指的是它带来的要素变化，而不是现金本身。更准确说，它导致收入增加，所以选收入。",
+            "points": 10,
+            "hasAnswer": true
+          }
+        ]
+      }
+    }
+  ],
+  "createdAt": "2026-07-07T12:05:10.062Z"
+}

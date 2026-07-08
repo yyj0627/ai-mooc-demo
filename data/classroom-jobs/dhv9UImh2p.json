@@ -1,0 +1,18 @@
+{
+  "id": "dhv9UImh2p",
+  "status": "running",
+  "step": "generating_scenes",
+  "progress": 35,
+  "message": "Generating scene 2/12: 会计的六大要素",
+  "createdAt": "2026-07-07T11:33:53.240Z",
+  "updatedAt": "2026-07-07T11:36:17.367Z",
+  "inputSummary": {
+    "requirementPreview": "请生成一门\"基础会计与财务实务\"课程，面向高职院校大数据与会计专业零基础新生。课程要求如下：\n\n【课程结构】共8-12个教学场景，包含：\n1. 知识讲解幻灯片（占比约50%）：涵盖会计是什么、会计六要素、会计恒等式、借贷记账法、会计分录、凭证与账簿、资产负债表、利润表\n2. 随堂测验（占比约20%）：在关键知识点后插入单选题/多选题，检测理解程度，需给出即时反馈\n3. 互动小游戏（至少1个）...",
+    "hasPdf": false,
+    "pdfTextLength": 0,
+    "pdfImageCount": 0
+  },
+  "scenesGenerated": 1,
+  "startedAt": "2026-07-07T11:33:53.253Z",
+  "totalScenes": 12
+}

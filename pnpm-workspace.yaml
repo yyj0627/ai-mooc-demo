@@ -1,0 +1,16 @@
+packages:
+  - "packages/*"
+  - "packages/@openmaic/*"
+  - "!packages/docs" # standalone docs sub-app: own lockfile, build, deploy
+allowBuilds:
+  '@biomejs/biome': true
+  '@google/genai': true
+  '@scarf/scarf': true
+  canvas: true
+  core-js: true
+  es5-ext: true
+  esbuild: true
+  msw: true
+  protobufjs: true
+  sharp: true
+  unrs-resolver: true

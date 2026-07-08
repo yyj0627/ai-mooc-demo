@@ -1,0 +1,18 @@
+{
+  "id": "jHpBGEnZiZ",
+  "status": "running",
+  "step": "generating_scenes",
+  "progress": 31,
+  "message": "Generating scene 1/9: 会计初探：从奶茶店说起",
+  "createdAt": "2026-07-07T11:44:15.591Z",
+  "updatedAt": "2026-07-07T11:46:17.310Z",
+  "inputSummary": {
+    "requirementPreview": "请生成一门基础会计与财务实务课程，面向高职院校大数据与会计专业零基础新生。课程结构：共8-10个教学场景，包含：(1)知识讲解幻灯片约50%-会计是什么、会计六要素、会计恒等式、借贷记账法、会计分录、凭证账簿、财务报表；(2)随堂测验约20%-关键知识点后插入单选题，需即时反馈和解析；(3)互动内容至少1个-如会计恒等式互动练习；(4)PBL项目实训至少1个-设计真实账务处理场景。每张幻灯片...",
+    "hasPdf": false,
+    "pdfTextLength": 0,
+    "pdfImageCount": 0
+  },
+  "scenesGenerated": 0,
+  "startedAt": "2026-07-07T11:44:15.596Z",
+  "totalScenes": 9
+}

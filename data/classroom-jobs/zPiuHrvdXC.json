@@ -1,0 +1,24 @@
+{
+  "id": "zPiuHrvdXC",
+  "status": "succeeded",
+  "step": "completed",
+  "progress": 100,
+  "message": "Classroom generation completed",
+  "createdAt": "2026-07-07T11:47:21.369Z",
+  "updatedAt": "2026-07-07T12:05:10.083Z",
+  "inputSummary": {
+    "requirementPreview": "请生成一门基础会计与财务实务课程，面向高职院校大数据与会计专业零基础新生。课程结构：共6-8个教学场景，包含：(1)知识讲解幻灯片约一半-会计是什么、会计六要素、会计恒等式、借贷记账法、会计分录、凭证账簿、财务报表；(2)随堂测验-关键知识点后插入单选题，带即时反馈；(3)互动游戏至少1个-如会计恒等式互动HTML练习；(4)PBL实训至少1个-真实账务处理场景。每张幻灯片不超过3个要点，口...",
+    "hasPdf": false,
+    "pdfTextLength": 0,
+    "pdfImageCount": 0
+  },
+  "scenesGenerated": 7,
+  "startedAt": "2026-07-07T11:47:21.386Z",
+  "totalScenes": 8,
+  "completedAt": "2026-07-07T12:05:10.080Z",
+  "result": {
+    "classroomId": "UgQWJq0Pn9",
+    "url": "http://localhost:3000/classroom/UgQWJq0Pn9",
+    "scenesCount": 7
+  }
+}
